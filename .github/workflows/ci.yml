@@ -17,7 +17,7 @@ jobs:
       - name: Run tests
         run: |
           set +e
-          pytest -q --tb=short > pytest.out 2>&1
+          python -m pytest -q --tb=short > pytest.out 2>&1
           rc=$?
           cat pytest.out
           if [ "$rc" -ne 0 ]; then
