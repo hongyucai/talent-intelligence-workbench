@@ -99,7 +99,7 @@ curl -s -X POST http://127.0.0.1:8000/talent/api/match \
 
 更多： [`docs/39 · 从招聘洞察到人才寻源`](docs/39-从招聘洞察到人才寻源-项目沉淀.md) ·
 [`docs/40 · 招聘寻源台前后端升级`](docs/40-招聘寻源台-前后端升级.md) ·
-[`docs/methods.md`](docs/methods.md) ·
+[`docs/41 · SIM 论文对比`](docs/41-SIM论文对比与设计启示.md) · [`docs/methods.md`](docs/methods.md) ·
 [数据与来源](data/dji_hiring/sources.json)
 
 ## 仓库结构
