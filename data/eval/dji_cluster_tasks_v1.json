@@ -1,0 +1,179 @@
+{
+  "suite_id": "dji_cluster_classification_v1",
+  "version": 1,
+  "created_at": "2026-12-22",
+  "task": "给定岗位标题+官方简介，预测主画像簇（5 选 1）",
+  "input_recipe": "title + '\n' + description",
+  "official": {
+    "n": 15,
+    "items": [
+      {
+        "task_id": "eval_01",
+        "job_id": "dji_campus_2027_01",
+        "title": "Agent 智能作业算法工程师",
+        "gold_cluster": "data_loop_agent",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_02",
+        "job_id": "dji_campus_2027_02",
+        "title": "大模型推理部署算法工程师",
+        "gold_cluster": "edge_ai_os",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_03",
+        "job_id": "dji_campus_2027_03",
+        "title": "机器学习算法工程师",
+        "gold_cluster": "data_loop_agent",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_04",
+        "job_id": "dji_campus_2027_04",
+        "title": "空间智能基础模型算法工程师",
+        "gold_cluster": "spatial_world",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_05",
+        "job_id": "dji_campus_2027_05",
+        "title": "世界模型算法工程师",
+        "gold_cluster": "spatial_world",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_06",
+        "job_id": "dji_campus_2027_06",
+        "title": "数据闭环与自动标注算法工程师",
+        "gold_cluster": "data_loop_agent",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_07",
+        "job_id": "dji_campus_2027_07",
+        "title": "数字管理研发工程师（深圳）",
+        "gold_cluster": "digital_builder",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_08",
+        "job_id": "dji_campus_2027_08",
+        "title": "空间智能 OS 工程师",
+        "gold_cluster": "edge_ai_os",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_09",
+        "job_id": "dji_campus_2027_09",
+        "title": "空间智能应用开发工程师",
+        "gold_cluster": "edge_ai_os",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_10",
+        "job_id": "dji_campus_2027_10",
+        "title": "端侧 AI 系统工程师",
+        "gold_cluster": "edge_ai_os",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_11",
+        "job_id": "dji_campus_2027_11",
+        "title": "后端开发工程师（深圳）",
+        "gold_cluster": "ai_platform",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_12",
+        "job_id": "dji_campus_2027_12",
+        "title": "AI DevOps 工程师",
+        "gold_cluster": "ai_platform",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_13",
+        "job_id": "dji_campus_2027_13",
+        "title": "AI全栈开发工程师（深圳）",
+        "gold_cluster": "ai_platform",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_14",
+        "job_id": "dji_campus_2027_14",
+        "title": "C++开发工程师（北京）",
+        "gold_cluster": "ai_platform",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      },
+      {
+        "task_id": "eval_15",
+        "job_id": "dji_campus_2027_15",
+        "title": "大前端开发工程师",
+        "gold_cluster": "ai_platform",
+        "label_provenance": "internal_sme_mapping_from_sourcing_playbook_v1; not an official DJI label"
+      }
+    ]
+  },
+  "synthetic_probe": {
+    "n": 10,
+    "items": [
+      {
+        "task_id": "syn_spatial_01",
+        "gold_cluster": "spatial_world",
+        "text": "研究方向是三维重建与空间理解，做过 3DGS 和 NeRF 场景重建，用 C++/CUDA 做渲染加速，希望把空间基础模型部署到机器人。"
+      },
+      {
+        "task_id": "syn_spatial_02",
+        "gold_cluster": "spatial_world",
+        "text": "多视图几何、SLAM 和三维视觉；在图形学实验室做世界模型与可控场景编辑，熟悉强化学习仿真和 sim-to-real。"
+      },
+      {
+        "task_id": "syn_edge_01",
+        "gold_cluster": "edge_ai_os",
+        "text": "做过 Linux RTOS 和 BSP 开发，熟悉 NPU/DSP 与量化部署，能用 TensorRT 将模型压缩到端侧低功耗设备。"
+      },
+      {
+        "task_id": "syn_edge_02",
+        "gold_cluster": "edge_ai_os",
+        "text": "编译器方向，做 MLIR/TVM 推理图优化和算子融合，关注内存带宽、时延和功耗，熟悉高性能 C++。"
+      },
+      {
+        "task_id": "syn_data_01",
+        "gold_cluster": "data_loop_agent",
+        "text": "研究主动学习、自动标注与长尾数据挖掘，构建大模型驱动的数据飞轮，设计 Agent 的 Tool-Use 与 Planner。"
+      },
+      {
+        "task_id": "syn_data_02",
+        "gold_cluster": "data_loop_agent",
+        "text": "做过视觉-语言 Agent 的工具调用、强化学习和自动化评测，关注数据质量与真值生成，用 Python 做实验。"
+      },
+      {
+        "task_id": "syn_platform_01",
+        "gold_cluster": "ai_platform",
+        "text": "后端全栈工程师，做过 AI DevOps 与研发效能平台，熟悉云原生、系统设计和前端体验，能写 C++ 和服务。"
+      },
+      {
+        "task_id": "syn_platform_02",
+        "gold_cluster": "ai_platform",
+        "text": "C++ 后端和前端开发，参与 Agent 平台和 AI 工具链建设，关注稳定性、系统性能与跨端质量。"
+      },
+      {
+        "task_id": "syn_digital_01",
+        "gold_cluster": "digital_builder",
+        "text": "工业工程背景，做过运筹优化、需求预测、供应链库存与路线规划，熟练用 SQL/Python 做业务建模和数据分析。"
+      },
+      {
+        "task_id": "syn_digital_02",
+        "gold_cluster": "digital_builder",
+        "text": "管理科学与数据分析背景，做过需求预测和分仓策略，想把业务经验转成可验证的规则、代码与数字化流程。"
+      }
+    ],
+    "note": "人工改写的小型合成探针；不是官方数据，不用于估计总体/雇佣效果，用作不退化检查。"
+  },
+  "limitations": [
+    "gold 是内部画像映射，不是官方标签或外部金标",
+    "n=15 极小，结果不具备统计显著性",
+    "synthetic probe 由项目参与者编写，可能污染/过拟合",
+    "不含真实候选人或招聘 Outcome"
+  ]
+}

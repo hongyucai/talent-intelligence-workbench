@@ -8,7 +8,7 @@ const pct = (v) => `${Math.round(Number(v) * 100)}%`;
 
 const state = {
   view: 'overview', overview: null, clusters: null, agents: null, evidence: null, files: null,
-  demo: null, allJobs: null, jobsData: null,
+  demo: null, optimization: null, allJobs: null, jobsData: null,
   filters: {category: '', city: '', q: '', cluster_id: ''},
   matchResult: null, outcomeResult: null,
   loadSeq: 0,
@@ -51,11 +51,12 @@ async function loadAll(showLoading = true) {
   const root = $('#view-root');
   if (showLoading) root.innerHTML = `<div class="loading"><span class="loader"></span>正在读取官方快照与 Playbook…</div>`;
   try {
-    const [overview, clusters, agents, evidence, files, demo] = await Promise.all([
+    const [overview, clusters, agents, evidence, files, demo, optimization] = await Promise.all([
       api('/talent/api/overview'), api('/talent/api/clusters'), api('/talent/api/agents'),
       api('/talent/api/evidence'), api('/talent/api/files'), api('/talent/api/matches/demo'),
+      api('/talent/api/optimization'),
     ]);
-    Object.assign(state, {overview, clusters, agents, evidence, files, demo});
+    Object.assign(state, {overview, clusters, agents, evidence, files, demo, optimization});
     if (!state.allJobs) state.allJobs = (await api('/talent/api/jobs')).items;
     renderView(state.view);
   } catch (err) {
@@ -65,7 +66,7 @@ async function loadAll(showLoading = true) {
 }
 
 function setView(name) {
-  state.view = ['overview','demand','sourcing','lab','evidence'].includes(name) ? name : 'overview';
+  state.view = ['overview','demand','sourcing','lab','evidence','optimization'].includes(name) ? name : 'overview';
   if (location.hash !== '#' + state.view) history.replaceState(null, '', '#' + state.view);
   renderView(state.view);
 }
@@ -82,7 +83,8 @@ function renderView(name) {
   else if (name === 'demand') { root.innerHTML = demandHtml(); bindDemand(); }
   else if (name === 'sourcing') { root.innerHTML = sourcingHtml(); bindSourcing(); }
   else if (name === 'lab') { root.innerHTML = labHtml(); bindLab(); renderMatch(); renderOutcome(); }
-  else { root.innerHTML = evidenceHtml(); bindEvidence(); }
+  else if (name === 'evidence') { root.innerHTML = evidenceHtml(); bindEvidence(); }
+  else { root.innerHTML = optimizationHtml(); }
   window.scrollTo({top:0, behavior:'instant'});
 }
 
@@ -148,6 +150,7 @@ function overviewHtml() {
       <div class="freebox" style="margin-bottom:7px"><h3>② 证据 → 画像</h3><p>空间智能 / 世界模型、端侧 AI/OS、数据闭环/Agent 三个核心 + AI 软件平台 + 数字管理构建者；带布尔搜索与渠道地图。</p></div>
       <div class="freebox"><h3>③ 画像 → 行动</h3><p>候选人主动同意 → 可解释匹配 → 面试 rubric → Outcome → v2 提案。没有真实数据，<b>不宣称已经变准</b>。</p></div>
       <div class="warn-note" style="margin-top:10px">不抓私域简历、不买卖简历、不自动群发；不做敏感属性筛人。当前没有真实候选人数据，也没有真实招聘 Outcome。</div>
+      <div style="margin-top:10px"><button class="btn btn-sm" data-go="optimization">看 SIM-lite 优化回路 →</button></div>
     </section>
   </div>
 
@@ -455,6 +458,74 @@ function evidenceHtml() {
 
 function bindEvidence() {}
 
+function optimizationHtml() {
+  const opt = state.optimization || {};
+  const r = opt.report || {};
+  const mem = opt.memory || {};
+  const p = (mem.problems || [])[0] || {};
+  const a = (p.attempts || [])[0] || {};
+  const b = r.baseline || {};
+  const c = r.candidate || {};
+  const loo = r.loo_validation || {};
+  const syn = r.synthetic_probe || {};
+  const gates = (r.gates || []).map(g => `<div class="sim-gate"><span class="chip ${g.ok ? 'chip-teal' : 'chip-amber'}">${g.ok ? 'PASS' : 'OPEN'}</span><b>${esc(g.id)}</b><span>${esc(g.note)}</span></div>`).join('');
+  const arms = (r.next_protocol?.arms || []).map((x, i) => `<div class="sim-arm"><span>0${i + 1}</span><b>${esc(x)}</b></div>`).join('');
+  const memoryExcerpt = {
+    memory_id: mem.memory_id, carried_from: mem.carried_from,
+    problem: p.id ? {id: p.id, name: p.name, opened_round: p.opened_round} : null,
+    attempt: a.round ? {
+      round: a.round, edit: a.edit, predicted: a.predicted, observed: a.observed,
+      context: a.context, accepted: a.accepted, decision: a.decision, backfilled: a.backfilled,
+    } : null,
+  };
+  const unverified = (r.not_verified || []).map(x => `<span class="mini-chip">${esc(x)}</span>`).join('');
+  return `
+  <div class="view-head"><div class="eyebrow">06 / OPTIMIZATION LOOP · SIM-LITE</div><h1>把“优化器的记忆”，<br>接到我们的 Playbook 进化层。</h1>
+  <p class="lede">借鉴 <a href="https://arxiv.org/abs/2611.18856" target="_blank" rel="noopener">arXiv:2611.18856</a> 的 <b>SIM</b>：先定义可测任务，再按“根因 → 编辑 → 预测 → 观察 → 上下文”保存尝试。不是把 prompt 交给 LLM 自己改，而是在当前 <b>AEL / BEWM / consent-first</b> 架构上加一个可回滚的优化记忆。</p></div>
+  <div class="warn-note"><b>SIM-lite pilot，不是完整 CRSI 复现。</b> 15 个 official tasks 的 gold 来自我们自己的画像映射，不是官方标签；n=15，没有统计显著性，也没有跨企业/跨模型四臂迁移。候选 harness 仍为 <b>candidate_for_human_review</b>，不自动生效。</div>
+  <div class="kpi-grid">
+    <div class="kpi-card"><div class="kpi-value">${fmt(b.correct)} → ${fmt(c.correct)}</div><div class="kpi-label">official tasks 命中</div><div class="kpi-hint">v1 keyword .65 → candidate .55 · n=${fmt(c.total)}</div></div>
+    <div class="kpi-card teal"><div class="kpi-value">${fmt(loo.heldout_correct)} / ${fmt(loo.heldout_total)}</div><div class="kpi-label">leave-one-out 验证</div><div class="kpi-hint">每折用 14 条选权重，测第 15 条</div></div>
+    <div class="kpi-card amber"><div class="kpi-value">${fmt(syn.candidate?.correct)} / ${fmt(syn.candidate?.total)}</div><div class="kpi-label">synthetic probe</div><div class="kpi-hint">人工改写探针 · baseline ${fmt(syn.baseline?.correct)}/${fmt(syn.baseline?.total)} · 不退化</div></div>
+    <div class="kpi-card"><div class="kpi-value">${fmt((mem.problems || []).length)}</div><div class="kpi-label">根因 problem</div><div class="kpi-hint">${fmt(p.attempts?.length)} attempt · 0 auto-promotion</div></div>
+  </div>
+
+  <div class="two-col">
+    <section class="panel"><div class="panel-head"><div><div class="panel-title">受控对照：先看基线，再看候选</div><div class="panel-desc">同一个打分器、同一任务集；唯一改动是 keyword_weight。完整 LOO 折数与逐任务结果在 API 里。</div></div><span class="chip chip-amber">INTERNAL PILOT</span></div>
+      <div class="bars">${barRow('v1 · .65', Math.round(b.accuracy * 100), 100)}${barRow('candidate .55', Math.round(c.accuracy * 100), 100)}</div>
+      <div class="bar-note">baseline ${fmt(b.correct)}/${fmt(b.total)} = ${pct(b.accuracy)} · candidate ${fmt(c.correct)}/${fmt(c.total)} = ${pct(c.accuracy)} · LOO <b>${fmt(loo.heldout_correct)}/${fmt(loo.heldout_total)}</b>（${esc(JSON.stringify(loo.picked_weight_counts || {}))}）<br>${esc(r.change?.edit || '')} · 修复 <b>${esc((r.delta?.fixed || []).join(', ') || '—')}</b> · 回退 <b>${esc((r.delta?.regressed || []).join(', ') || '无')}</b></div>
+      <div class="sim-caution">⚠ 这不是独立外部 held-out。gold 是内部画像映射；n=15；标题-only 仍 11/15（candidate 11/15），属于未解决 open problem。</div>
+    </section>
+    <section class="panel"><div class="panel-head"><div><div class="panel-title">问题 → 编辑 → 预测 → 实测</div><div class="panel-desc">SIM 的“先 predicted，后 observed”不是脚注，而是记录的一部分。</div></div><span class="chip chip-teal">SIM-LITE</span></div>
+      <div class="sim-problem"><div class="sim-pid">${esc(p.id || 'P1')} · ${esc(p.name || '')}</div>
+        <dl class="sim-kv"><dt>编辑</dt><dd>${esc(a.edit?.what || '')}</dd>
+          <dt>预测</dt><dd>${esc((a.predicted?.fixed_tasks || []).join(', '))} 会修复；其余不退化</dd>
+          <dt>实测</dt><dd>official ${fmt(a.observed?.official?.passed)}/${fmt(a.observed?.official?.total)}；fixed=${esc((a.observed?.official?.fixed || []).join(', '))}；regressed=${esc((a.observed?.official?.regressed || []).join(', ') || '无')}</dd>
+          <dt>上下文</dt><dd>${esc(a.context?.domain || '')} · ${esc(a.context?.split || '')} · ${esc(a.context?.policy || '')}</dd>
+          <dt>决策</dt><dd>${esc(a.decision || '')} · accepted=${esc(String(a.accepted))} · promotion held</dd>
+        </dl>
+      </div>
+    </section>
+  </div>
+
+  <div class="section-head"><h2>SIM-lite 记录：problem → attempts → context</h2><span class="link">machine-readable / human-reviewable</span></div>
+  <details class="sim-memory"><summary>展开 memory excerpt（完整 JSON 在 /talent/api/optimization）</summary><pre class="sim-code">${esc(JSON.stringify(memoryExcerpt, null, 2))}</pre></details>
+
+  <div class="grid-2" style="margin-top:12px">
+    <section class="panel"><div class="panel-head"><div><div class="panel-title">下一步：缺的四臂迁移实验</div><div class="panel-desc">在第二 domain 上比较同一 evolved harness 的不同记忆。</div></div><span class="chip chip-amber">NOT EXECUTED</span></div>
+      <div class="sim-arms">${arms}</div>
+      <div class="bar-note">${esc((r.next_protocol?.requirements || []).join(' · '))}</div>
+      <div class="sim-caution">不需要先把 LLM 接进 loop：可以先固定任务与评分，由人提出 candidate edit，再逐步自动化 proposer/selector。仍然遵守 AEL——候选只产 proposal，人工复核后才生效。</div>
+    </section>
+    <section class="panel"><div class="panel-head"><div><div class="panel-title">Gate 与未验证项</div><div class="panel-desc">差距就留在这里，不藏到脚注。</div></div><span class="chip chip-blue">HOLD</span></div>
+      <div class="sim-gates">${gates}</div>
+      <div class="chip-line" style="margin-top:8px">${unverified}</div>
+      <div class="bar-note">下一步不自动改 consent / AEL / 反歧视门；没有 y 的真实 Outcome 前，不下“招聘效果变好”的结论。</div>
+    </section>
+  </div>
+  <div class="footnote" style="margin-top:12px"><span><b>来源：</b>arXiv:2611.18856v2 §3.2 SIM / §3.3 CRSI / §4.2–4.4 results / Appendix D.3 record format</span><span><b>当前：</b>SIM-lite pilot · candidate not active</span></div>`;
+}
+
 
 /* ---------- modal + global events ---------- */
 function openJob(jobId) {
@@ -493,13 +564,13 @@ function bindGlobal() {
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
   window.addEventListener('hashchange', () => {
     const v = (location.hash || '#overview').replace(/^#\/?/, '');
-    if (['overview','demand','sourcing','lab','evidence'].includes(v) && v !== state.view) renderView(v);
+    if (['overview','demand','sourcing','lab','evidence','optimization'].includes(v) && v !== state.view) renderView(v);
   });
 }
 
 async function init() {
   state.view = (location.hash || '#overview').replace(/^#\/?/, '') || 'overview';
-  if (!['overview','demand','sourcing','lab','evidence'].includes(state.view)) state.view = 'overview';
+  if (!['overview','demand','sourcing','lab','evidence','optimization'].includes(state.view)) state.view = 'overview';
   bindGlobal();
   await loadAll();
   // deep link to job? #demand only; leave job modal simple.

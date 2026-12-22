@@ -1,0 +1,609 @@
+{
+  "report_id": "harness_eval_dji_cluster_v1",
+  "created_at": "2026-12-22T11:52:54+08:00",
+  "status": "candidate_for_human_review",
+  "paper_reference": "arXiv:2611.18856v2, §3.2 / §3.3 / Appendix D.3 (SIM field design); §4.2 / §4.4 (controlled comparison idea)",
+  "suite_id": "dji_cluster_classification_v1",
+  "task_definition": "给定岗位标题+官方简介，预测主画像簇（5 选 1）",
+  "input_recipe": "title + '\n' + description",
+  "baseline": {
+    "weight": 0.65,
+    "correct": 14,
+    "total": 15,
+    "accuracy": 0.9333,
+    "errors": [
+      {
+        "task_id": "eval_04",
+        "job_id": "dji_campus_2027_04",
+        "gold": "spatial_world",
+        "predicted": "edge_ai_os",
+        "correct": false
+      }
+    ],
+    "results": [
+      {
+        "task_id": "eval_01",
+        "job_id": "dji_campus_2027_01",
+        "gold": "data_loop_agent",
+        "predicted": "data_loop_agent",
+        "correct": true
+      },
+      {
+        "task_id": "eval_02",
+        "job_id": "dji_campus_2027_02",
+        "gold": "edge_ai_os",
+        "predicted": "edge_ai_os",
+        "correct": true
+      },
+      {
+        "task_id": "eval_03",
+        "job_id": "dji_campus_2027_03",
+        "gold": "data_loop_agent",
+        "predicted": "data_loop_agent",
+        "correct": true
+      },
+      {
+        "task_id": "eval_04",
+        "job_id": "dji_campus_2027_04",
+        "gold": "spatial_world",
+        "predicted": "edge_ai_os",
+        "correct": false
+      },
+      {
+        "task_id": "eval_05",
+        "job_id": "dji_campus_2027_05",
+        "gold": "spatial_world",
+        "predicted": "spatial_world",
+        "correct": true
+      },
+      {
+        "task_id": "eval_06",
+        "job_id": "dji_campus_2027_06",
+        "gold": "data_loop_agent",
+        "predicted": "data_loop_agent",
+        "correct": true
+      },
+      {
+        "task_id": "eval_07",
+        "job_id": "dji_campus_2027_07",
+        "gold": "digital_builder",
+        "predicted": "digital_builder",
+        "correct": true
+      },
+      {
+        "task_id": "eval_08",
+        "job_id": "dji_campus_2027_08",
+        "gold": "edge_ai_os",
+        "predicted": "edge_ai_os",
+        "correct": true
+      },
+      {
+        "task_id": "eval_09",
+        "job_id": "dji_campus_2027_09",
+        "gold": "edge_ai_os",
+        "predicted": "edge_ai_os",
+        "correct": true
+      },
+      {
+        "task_id": "eval_10",
+        "job_id": "dji_campus_2027_10",
+        "gold": "edge_ai_os",
+        "predicted": "edge_ai_os",
+        "correct": true
+      },
+      {
+        "task_id": "eval_11",
+        "job_id": "dji_campus_2027_11",
+        "gold": "ai_platform",
+        "predicted": "ai_platform",
+        "correct": true
+      },
+      {
+        "task_id": "eval_12",
+        "job_id": "dji_campus_2027_12",
+        "gold": "ai_platform",
+        "predicted": "ai_platform",
+        "correct": true
+      },
+      {
+        "task_id": "eval_13",
+        "job_id": "dji_campus_2027_13",
+        "gold": "ai_platform",
+        "predicted": "ai_platform",
+        "correct": true
+      },
+      {
+        "task_id": "eval_14",
+        "job_id": "dji_campus_2027_14",
+        "gold": "ai_platform",
+        "predicted": "ai_platform",
+        "correct": true
+      },
+      {
+        "task_id": "eval_15",
+        "job_id": "dji_campus_2027_15",
+        "gold": "ai_platform",
+        "predicted": "ai_platform",
+        "correct": true
+      }
+    ],
+    "harness_id": "cluster_keyword_0.65",
+    "keyword_weight": 0.65,
+    "status": "current_active"
+  },
+  "candidate": {
+    "weight": 0.55,
+    "correct": 15,
+    "total": 15,
+    "accuracy": 1.0,
+    "errors": [],
+    "results": [
+      {
+        "task_id": "eval_01",
+        "job_id": "dji_campus_2027_01",
+        "gold": "data_loop_agent",
+        "predicted": "data_loop_agent",
+        "correct": true
+      },
+      {
+        "task_id": "eval_02",
+        "job_id": "dji_campus_2027_02",
+        "gold": "edge_ai_os",
+        "predicted": "edge_ai_os",
+        "correct": true
+      },
+      {
+        "task_id": "eval_03",
+        "job_id": "dji_campus_2027_03",
+        "gold": "data_loop_agent",
+        "predicted": "data_loop_agent",
+        "correct": true
+      },
+      {
+        "task_id": "eval_04",
+        "job_id": "dji_campus_2027_04",
+        "gold": "spatial_world",
+        "predicted": "spatial_world",
+        "correct": true
+      },
+      {
+        "task_id": "eval_05",
+        "job_id": "dji_campus_2027_05",
+        "gold": "spatial_world",
+        "predicted": "spatial_world",
+        "correct": true
+      },
+      {
+        "task_id": "eval_06",
+        "job_id": "dji_campus_2027_06",
+        "gold": "data_loop_agent",
+        "predicted": "data_loop_agent",
+        "correct": true
+      },
+      {
+        "task_id": "eval_07",
+        "job_id": "dji_campus_2027_07",
+        "gold": "digital_builder",
+        "predicted": "digital_builder",
+        "correct": true
+      },
+      {
+        "task_id": "eval_08",
+        "job_id": "dji_campus_2027_08",
+        "gold": "edge_ai_os",
+        "predicted": "edge_ai_os",
+        "correct": true
+      },
+      {
+        "task_id": "eval_09",
+        "job_id": "dji_campus_2027_09",
+        "gold": "edge_ai_os",
+        "predicted": "edge_ai_os",
+        "correct": true
+      },
+      {
+        "task_id": "eval_10",
+        "job_id": "dji_campus_2027_10",
+        "gold": "edge_ai_os",
+        "predicted": "edge_ai_os",
+        "correct": true
+      },
+      {
+        "task_id": "eval_11",
+        "job_id": "dji_campus_2027_11",
+        "gold": "ai_platform",
+        "predicted": "ai_platform",
+        "correct": true
+      },
+      {
+        "task_id": "eval_12",
+        "job_id": "dji_campus_2027_12",
+        "gold": "ai_platform",
+        "predicted": "ai_platform",
+        "correct": true
+      },
+      {
+        "task_id": "eval_13",
+        "job_id": "dji_campus_2027_13",
+        "gold": "ai_platform",
+        "predicted": "ai_platform",
+        "correct": true
+      },
+      {
+        "task_id": "eval_14",
+        "job_id": "dji_campus_2027_14",
+        "gold": "ai_platform",
+        "predicted": "ai_platform",
+        "correct": true
+      },
+      {
+        "task_id": "eval_15",
+        "job_id": "dji_campus_2027_15",
+        "gold": "ai_platform",
+        "predicted": "ai_platform",
+        "correct": true
+      }
+    ],
+    "harness_id": "cluster_keyword_0.55_candidate",
+    "keyword_weight": 0.55,
+    "status": "proposed_for_human_review"
+  },
+  "change": {
+    "field": "keyword_weight",
+    "before": 0.65,
+    "after": 0.55,
+    "edit": "0.65 → 0.55（更依赖语义相似度，仍保留 55% 关键词解释性）",
+    "reason": "baseline 的 1 个错误是‘空间智能基础模型’被端侧关键词压过；降低关键词权重后按 LOO 选择此候选。"
+  },
+  "delta": {
+    "correct": 1,
+    "accuracy": 0.0667,
+    "fixed": [
+      "eval_04"
+    ],
+    "regressed": []
+  },
+  "loo_validation": {
+    "grid": [
+      0.25,
+      0.35,
+      0.45,
+      0.55
+    ],
+    "folds": 15,
+    "heldout_correct": 15,
+    "heldout_total": 15,
+    "heldout_accuracy": 1.0,
+    "picked_weight_counts": {
+      "0.25": 0,
+      "0.35": 0,
+      "0.45": 0,
+      "0.55": 15
+    },
+    "folds_detail": [
+      {
+        "task_id": "eval_01",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_02",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_03",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_04",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_05",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_06",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_07",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_08",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_09",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_10",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_11",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_12",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_13",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_14",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      },
+      {
+        "task_id": "eval_15",
+        "weight": 0.55,
+        "train_correct": 14,
+        "train_total": 14,
+        "heldout_correct": 1
+      }
+    ],
+    "note": "LOO internal pilot: weight chosen on 14 tasks, tested on the 1 left out. Tiny n; labels are our own mapping."
+  },
+  "synthetic_probe": {
+    "baseline": {
+      "weight": 0.65,
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0,
+      "errors": [],
+      "results": [
+        {
+          "task_id": "syn_spatial_01",
+          "job_id": null,
+          "gold": "spatial_world",
+          "predicted": "spatial_world",
+          "correct": true
+        },
+        {
+          "task_id": "syn_spatial_02",
+          "job_id": null,
+          "gold": "spatial_world",
+          "predicted": "spatial_world",
+          "correct": true
+        },
+        {
+          "task_id": "syn_edge_01",
+          "job_id": null,
+          "gold": "edge_ai_os",
+          "predicted": "edge_ai_os",
+          "correct": true
+        },
+        {
+          "task_id": "syn_edge_02",
+          "job_id": null,
+          "gold": "edge_ai_os",
+          "predicted": "edge_ai_os",
+          "correct": true
+        },
+        {
+          "task_id": "syn_data_01",
+          "job_id": null,
+          "gold": "data_loop_agent",
+          "predicted": "data_loop_agent",
+          "correct": true
+        },
+        {
+          "task_id": "syn_data_02",
+          "job_id": null,
+          "gold": "data_loop_agent",
+          "predicted": "data_loop_agent",
+          "correct": true
+        },
+        {
+          "task_id": "syn_platform_01",
+          "job_id": null,
+          "gold": "ai_platform",
+          "predicted": "ai_platform",
+          "correct": true
+        },
+        {
+          "task_id": "syn_platform_02",
+          "job_id": null,
+          "gold": "ai_platform",
+          "predicted": "ai_platform",
+          "correct": true
+        },
+        {
+          "task_id": "syn_digital_01",
+          "job_id": null,
+          "gold": "digital_builder",
+          "predicted": "digital_builder",
+          "correct": true
+        },
+        {
+          "task_id": "syn_digital_02",
+          "job_id": null,
+          "gold": "digital_builder",
+          "predicted": "digital_builder",
+          "correct": true
+        }
+      ]
+    },
+    "candidate": {
+      "weight": 0.55,
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0,
+      "errors": [],
+      "results": [
+        {
+          "task_id": "syn_spatial_01",
+          "job_id": null,
+          "gold": "spatial_world",
+          "predicted": "spatial_world",
+          "correct": true
+        },
+        {
+          "task_id": "syn_spatial_02",
+          "job_id": null,
+          "gold": "spatial_world",
+          "predicted": "spatial_world",
+          "correct": true
+        },
+        {
+          "task_id": "syn_edge_01",
+          "job_id": null,
+          "gold": "edge_ai_os",
+          "predicted": "edge_ai_os",
+          "correct": true
+        },
+        {
+          "task_id": "syn_edge_02",
+          "job_id": null,
+          "gold": "edge_ai_os",
+          "predicted": "edge_ai_os",
+          "correct": true
+        },
+        {
+          "task_id": "syn_data_01",
+          "job_id": null,
+          "gold": "data_loop_agent",
+          "predicted": "data_loop_agent",
+          "correct": true
+        },
+        {
+          "task_id": "syn_data_02",
+          "job_id": null,
+          "gold": "data_loop_agent",
+          "predicted": "data_loop_agent",
+          "correct": true
+        },
+        {
+          "task_id": "syn_platform_01",
+          "job_id": null,
+          "gold": "ai_platform",
+          "predicted": "ai_platform",
+          "correct": true
+        },
+        {
+          "task_id": "syn_platform_02",
+          "job_id": null,
+          "gold": "ai_platform",
+          "predicted": "ai_platform",
+          "correct": true
+        },
+        {
+          "task_id": "syn_digital_01",
+          "job_id": null,
+          "gold": "digital_builder",
+          "predicted": "digital_builder",
+          "correct": true
+        },
+        {
+          "task_id": "syn_digital_02",
+          "job_id": null,
+          "gold": "digital_builder",
+          "predicted": "digital_builder",
+          "correct": true
+        }
+      ]
+    },
+    "note": "10 条人工改写探针；不是独立外部验证，只作不退化检查。"
+  },
+  "diagnostics": {
+    "title_only": {
+      "baseline": {
+        "correct": 11,
+        "total": 15
+      },
+      "candidate": {
+        "correct": 11,
+        "total": 15
+      },
+      "note": "标题-only 仍有 4 个错误；当前候选没有解决，是 open problem。"
+    }
+  },
+  "gates": [
+    {
+      "id": "official_source",
+      "ok": true,
+      "note": "15 条输入来自 D01 官方热招岗位；label 是内部画像映射，不是官方标签"
+    },
+    {
+      "id": "human_review",
+      "ok": false,
+      "note": "候选未自动晋升 active；需要人工复核"
+    },
+    {
+      "id": "statistical_significance",
+      "ok": false,
+      "note": "n=15，无独立外部验证，不报告 p 值/显著性"
+    },
+    {
+      "id": "cross_domain_transfer",
+      "ok": false,
+      "note": "未做第二领域/模型迁移；没有四臂完整对照"
+    }
+  ],
+  "not_verified": [
+    "独立 external held-out",
+    "跨企业/跨岗位迁移",
+    "真实招聘 Outcome",
+    "统计显著性与成本收益"
+  ],
+  "next_protocol": {
+    "status": "not_executed",
+    "arms": [
+      "Cold Start",
+      "Harness Transfer",
+      "Problem-Only Memory",
+      "Full SIM"
+    ],
+    "requirements": [
+      "第二域：JobIntel 科学分析岗位（不同 domain）",
+      "固定 target policy/任务/rounds/candidate budget",
+      "n 个独立 source run",
+      "报告 effect size + CI；held-out 不进入优化"
+    ]
+  }
+}

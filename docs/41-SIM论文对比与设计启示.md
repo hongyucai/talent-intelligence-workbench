@@ -1,5 +1,7 @@
 # 41 · 对比 arXiv:2611.18856：Self-Improvement Memory 与当前系统设计
 
+> 2026-12-22 落地进展：本轮已实现 SIM-lite 第一步，见 [docs/42-SIM-lite落地报告](42-SIM-lite落地报告.md)。
+
 > 论文：[Self-Improvement Memory Enables Continual Recursive Self-Improvement](https://arxiv.org/abs/2611.18856)（v2, 2026-11-29；CC BY 4.0）
 > 对比对象：当前 **Talent Intelligence Workbench / 大疆招聘寻源台**（已实现）+ **SwarmLoop / AEL / BEWM** 的系统设计（部分仍是蓝图）。
 > **结论先行：二者不是替代关系。论文补的是“优化器自己的持续经验记忆”（SIM），我们有的是“有证据边界、有治理、有领域接地”的外层系统。我们最大的差距是缺一个可重复测量、可跨域迁移的 harness 优化闭环。**

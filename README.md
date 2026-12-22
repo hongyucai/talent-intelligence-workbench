@@ -43,7 +43,7 @@ python3 -m app.main
 
 无需 Node 构建；前端是原生 JS + CSS。API 文档由 FastAPI 自动生成（`/docs`）。
 
-## 五个界面
+## 六个界面
 
 | 界面 | 你能做什么 |
 |---|---|
@@ -51,9 +51,12 @@ python3 -m app.main
 | **02 岗位图谱** | 15 条官方岗位、类别/城市/主题条形图；按类别/画像/城市/关键词筛选；点卡看 JD 原文与官方链接 |
 | **03 画像与渠道** | 5 条画像卡、布尔搜索串一键复制、8 个 Agent 的能做/不能做、consent 边界 |
 | **04 试算台** | 合成画像匹配（Top 5 分数 + 命中信号）；Outcome → v2 提案（Beta 后验，**只预览、不写盘**） |
-| **05 证据与交付** | 4 个官方来源、引语、SHA-256；17 个交付文件下载 |
+| **05 证据与交付** | 4 个官方来源、引语、SHA-256；18 个交付文件下载 |
+| **06 优化回路** | SIM-lite harness eval：14→15、LOO 15/15、P1 尝试记录、gates；候选不自动生效 |
 
 ![试算台](deliverables/大疆招聘需求案例/招聘寻源台-试算台.png)
+
+![SIM-lite 优化回路](deliverables/大疆招聘需求案例/招聘寻源台-优化回路.png)
 
 ## 后端 API
 
@@ -99,7 +102,7 @@ curl -s -X POST http://127.0.0.1:8000/talent/api/match \
 
 更多： [`docs/39 · 从招聘洞察到人才寻源`](docs/39-从招聘洞察到人才寻源-项目沉淀.md) ·
 [`docs/40 · 招聘寻源台前后端升级`](docs/40-招聘寻源台-前后端升级.md) ·
-[`docs/41 · SIM 论文对比`](docs/41-SIM论文对比与设计启示.md) · [`docs/methods.md`](docs/methods.md) ·
+[`docs/41 · SIM 论文对比`](docs/41-SIM论文对比与设计启示.md) · [`docs/42 · SIM-lite 落地报告`](docs/42-SIM-lite落地报告.md) · [`docs/methods.md`](docs/methods.md) ·
 [数据与来源](data/dji_hiring/sources.json)
 
 ## 仓库结构
@@ -111,12 +114,12 @@ jobintel/
   sourcing.py               5 条画像、8 个 Agent、Outcome 学习
   talent_api.py             /talent/api/* 路由
   bayes.py · vector.py       Beta 后验 / 128 维确定性向量
-web/talent/                 五段式前端（无构建步骤）
+web/talent/                 六段式前端（无构建步骤）
 data/dji_hiring/            官方快照、原文 HTML、sources.json
 data/playbooks/             enterprise_hiring_sourcing_v1 通用模板
 deliverables/大疆招聘需求案例/  4 页洞察、3 页寻源作战包、1 页速览、数据与截图
 docs/                       方法与前后端说明
-tests/                      16 个 pytest 用例
+tests/                      21 个 pytest 用例
 .github/workflows/ci.yml    GitHub Actions
 ```
 

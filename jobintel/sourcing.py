@@ -174,7 +174,8 @@ DEMO_MATCH_TERMS: dict[str, list[str]] = {
 }
 
 
-def score_profile(profile_text: str, playbook: dict[str, Any]) -> list[dict[str, Any]]:
+def score_profile(profile_text: str, playbook: dict[str, Any],
+                  keyword_weight: float = 0.65) -> list[dict[str, Any]]:
     """Score a *demo* profile against cluster descriptions. No storage, no PII use."""
     d, _ = load_dji()
     titles = {j["title"]: j for j in d["jobs"]}
@@ -187,7 +188,8 @@ def score_profile(profile_text: str, playbook: dict[str, Any]) -> list[dict[str,
         sim = cosine(pv, embed(docs))
         hits = [t for t in DEMO_MATCH_TERMS[c["id"]] if t.lower() in profile_text.lower()]
         hit_score = min(1.0, len(hits) / 5.0)
-        combined = round(0.65 * hit_score + 0.35 * max(0.0, sim), 4)
+        w = max(0.0, min(1.0, float(keyword_weight)))
+        combined = round(w * hit_score + (1.0 - w) * max(0.0, sim), 4)
         scores.append({"cluster_id": c["id"], "cluster_name": c["name"], "score": combined,
                        "keyword_hit_score": hit_score, "matched_terms": hits, "vector_similarity": sim,
                        "evidence": f"画像命中 {len(hits)} 个信号词：{', '.join(hits) or '无'}",
@@ -196,8 +198,9 @@ def score_profile(profile_text: str, playbook: dict[str, Any]) -> list[dict[str,
     return scores
 
 
-def match_profile(profile_text: str, playbook: dict[str, Any]) -> dict[str, Any]:
-    scores = score_profile(profile_text, playbook)
+def match_profile(profile_text: str, playbook: dict[str, Any],
+                  keyword_weight: float = 0.65) -> dict[str, Any]:
+    scores = score_profile(profile_text, playbook, keyword_weight=keyword_weight)
     return {"top_cluster": scores[0], "all_scores": scores,
             "synthetic_demo": True, "not_stored": True,
             "warning": "仅用于合成/公开描述的试算；不要粘贴真实简历或联系方式；不保存输入。"}

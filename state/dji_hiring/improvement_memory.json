@@ -1,0 +1,64 @@
+{
+  "memory_id": "sim_lite_dji_cluster_v1",
+  "created_at": "2026-12-22T11:52:54+08:00",
+  "next_id": 2,
+  "carried_from": {
+    "domain": "dji_campus_2027",
+    "harness": "cluster_keyword_0.65"
+  },
+  "aliases": {},
+  "format": "SIM-lite: problem → attempts → prediction → observation → context",
+  "problems": [
+    {
+      "id": "P1",
+      "name": "关键词权重偏高：‘空间智能基础模型’被‘端侧/量化’信号压过",
+      "opened_round": 1,
+      "attempts": [
+        {
+          "round": 1,
+          "sample": "dji_cluster_classification_v1: 15 official tasks + 10 synthetic probe",
+          "edit": {
+            "id": "candidate_keyword_weight_055",
+            "what": "keyword_weight 0.65 → 0.55",
+            "files": [
+              "jobintel/sourcing.py"
+            ]
+          },
+          "rationale": "baseline 的唯一错误来自词面命中权重压过语义相似度；先预测它会修复该错例，再看是否回归。",
+          "predicted": {
+            "fixed_tasks": [
+              "eval_04"
+            ],
+            "no_regression": "其余 14 个 official + 10 synthetic"
+          },
+          "observed": {
+            "official": {
+              "passed": 15,
+              "total": 15,
+              "fixed": [
+                "eval_04"
+              ],
+              "missed": [],
+              "regressed": []
+            },
+            "synthetic_probe": {
+              "passed": 10,
+              "total": 10
+            }
+          },
+          "context": {
+            "domain": "dji_campus_2027",
+            "eval_suite": "dji_cluster_classification_v1",
+            "policy": "deterministic score_profile",
+            "split": "LOOCV (14 train / 1 held-out)",
+            "round": 1,
+            "gold": "internal SME mapping from sourcing_playbook v1; not official"
+          },
+          "accepted": true,
+          "decision": "candidate_selected_for_human_review",
+          "backfilled": false
+        }
+      ]
+    }
+  ]
+}

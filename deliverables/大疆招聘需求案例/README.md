@@ -52,7 +52,7 @@ uvicorn app.main:app --port 8000
 
 后端：`jobintel/talent_api.py`（`/talent/api/*`）；前端：`web/talent/{index.html,style.css,app.js}`；测试：`tests/test_talent_api.py`；说明：[docs/40](../../docs/40-招聘寻源台-前后端升级.md)。
 
-实屏：[招聘寻源台-总览.png](招聘寻源台-总览.png) · [招聘寻源台-试算台.png](招聘寻源台-试算台.png)
+实屏：[招聘寻源台-总览.png](招聘寻源台-总览.png) · [招聘寻源台-试算台.png](招聘寻源台-试算台.png) · [招聘寻源台-优化回路.png](招聘寻源台-优化回路.png)
 
 ## 4 页都讲了什么
 

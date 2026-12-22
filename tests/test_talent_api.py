@@ -115,6 +115,21 @@ def test_files_allowlist_and_health(client):
     assert client.get("/talent/api/health").json()["ok"] is True
 
 
+
+def test_optimization_endpoint_and_candidate_harness(client):
+    op = client.get("/talent/api/optimization").json()
+    assert op["ok"] is True and op["status"] == "sim_lite_pilot"
+    report = op["report"]
+    assert report["baseline"]["correct"] == 14 and report["candidate"]["correct"] == 15
+    assert report["candidate"]["keyword_weight"] == 0.55
+    assert op["memory"]["problems"][0]["id"] == "P1"
+    assert report["gates"][1]["ok"] is False  # human review still pending
+    text = "3DGS 4DGS NeRF SLAM C++ PyTorch CUDA 三维重建 世界模型 仿真"
+    assert client.post("/talent/api/match", json={"profile_text": text}).json()["harness"] == "v1"
+    r = client.post("/talent/api/match", json={"profile_text": text, "harness": "candidate"})
+    assert r.status_code == 200 and r.json()["keyword_weight"] == 0.55
+    assert client.post("/talent/api/match", json={"profile_text": text, "harness": "magic"}).status_code == 422
+
 def test_openapi_is_available(client):
     assert client.get("/docs").status_code == 200
     spec = client.get("/openapi.json").json()

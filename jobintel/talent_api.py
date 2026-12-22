@@ -11,6 +11,7 @@ Endpoints (all under /talent/api):
   GET  /agents                 eight agent roles + boundaries
   GET  /playbook               full v1 sourcing playbook
   GET  /evidence               four official sources with quotes + SHA-256
+  GET  /optimization           SIM-lite harness eval + improvement memory
   GET  /matches/demo           four SYNTHETIC demo profiles
   POST /match                  score a demo profile (not stored; no PII)
   POST /outcomes/preview       preview a human-review-only v2 proposal
@@ -30,12 +31,12 @@ from urllib.parse import quote
 from fastapi import APIRouter, Body, HTTPException, Query
 from fastapi.responses import FileResponse
 
-from . import dji_case, sourcing
+from . import dji_case, harness_lab, sourcing
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "dji_hiring"
 OUT = ROOT / "deliverables" / "大疆招聘需求案例"
-API_VERSION = "talent-1.0"
+API_VERSION = "talent-1.1"
 WARNING = "案例模拟，非大疆官方发布。仅使用 2026-12-22 的官方公开招聘页；15 条热招岗位不等于全部校招/社招岗位；不编造薪资/headcount/学历经验。"
 
 router = APIRouter(prefix="/talent/api", tags=["talent"])
@@ -171,6 +172,24 @@ def playbook() -> dict[str, Any]:
     return {"ok": True, **snapshot()["playbook"]}
 
 
+@lru_cache(maxsize=1)
+def optimization_snapshot() -> dict[str, Any]:
+    """Load the SIM-lite pilot; compute in memory if a fresh clone has no state."""
+    state = ROOT / "state" / "dji_hiring"
+    try:
+        report = json.loads((state / "harness_eval_report.json").read_text(encoding="utf-8"))
+        memory = json.loads((state / "improvement_memory.json").read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        report, memory = harness_lab.build_pilot()
+    return {"report": report, "memory": memory,
+            "status": "sim_lite_pilot", "note": "候选不自动生效；需人工复核。未做跨域四臂迁移。"}
+
+
+@router.get("/optimization")
+def optimization() -> dict[str, Any]:
+    return {"ok": True, **optimization_snapshot()}
+
+
 @router.get("/evidence")
 def evidence() -> dict[str, Any]:
     src = snapshot()["sources"]
@@ -195,8 +214,13 @@ def match(payload: dict[str, Any] | None = Body(default=None)) -> dict[str, Any]
         raise HTTPException(status_code=422, detail="profile_text 太短（至少 12 个字符）")
     if len(text) > 4000:
         raise HTTPException(status_code=422, detail="profile_text 过长（最多 4000 字符）")
-    res = sourcing.match_profile(text, snapshot()["playbook"])
-    return {"ok": True, **res, "stored": False}
+    harness = str(body.get("harness") or "v1")
+    if harness not in {"v1", "candidate"}:
+        raise HTTPException(status_code=422, detail="harness 只支持 v1 / candidate")
+    weight = (optimization_snapshot()["report"]["candidate"]["keyword_weight"]
+              if harness == "candidate" else 0.65)
+    res = sourcing.match_profile(text, snapshot()["playbook"], keyword_weight=weight)
+    return {"ok": True, **res, "stored": False, "harness": harness, "keyword_weight": weight}
 
 
 @router.post("/outcomes/preview")
