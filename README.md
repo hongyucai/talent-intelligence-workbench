@@ -1,5 +1,7 @@
 # Talent Intelligence Workbench
 
+[![CI](https://github.com/hongyucai/talent-intelligence-workbench/actions/workflows/ci.yml/badge.svg)](https://github.com/hongyucai/talent-intelligence-workbench/actions/workflows/ci.yml)
+
 ### 大疆 2027 校招 · 招聘寻源台
 
 **从 15 条官方热招岗位，到 5 条人才画像、8 个智能体，再到一套 consent-first 的寻源 Playbook。**

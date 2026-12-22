@@ -14,4 +14,17 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r requirements-dev.txt
-      - run: pytest -q
+      - name: Run tests
+        run: |
+          set +e
+          pytest -q --tb=short > pytest.out 2>&1
+          rc=$?
+          cat pytest.out
+          if [ "$rc" -ne 0 ]; then
+            python - <<'PY'
+          from pathlib import Path
+          text = Path('pytest.out').read_text(errors='replace')[-7000:]
+          print('::error title=Tests failed::' + text.replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A'))
+          PY
+          fi
+          exit $rc
