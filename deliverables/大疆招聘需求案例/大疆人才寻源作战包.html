@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=793"><title>大疆人才寻源作战包 · 能帮他们找到这些人吗？</title><style>
+:root{--paper:#F3EFE6;--ink:#0A2035;--muted:#5A6B78;--line:rgba(10,32,53,.16);--navy:#08243D;--blue:#0C4A78;--cyan:#6FCBD6;--amber:#F5BA61;--teal:#0C7769;--rust:#A1512D;
+--sans:"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;--mono:"SF Mono","JetBrains Mono","Menlo",monospace}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#D9D5CA}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+.page{zoom:1.18;position:relative;width:672px;height:951px;margin:0 auto 18px;overflow:hidden;background:var(--paper);background-image:radial-gradient(rgba(10,32,53,.07) .6px,transparent .7px);background-size:20px 20px}
+.page:first-child{margin-top:0}
+.pad{padding:30px 38px 24px}
+.brandrow{display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:.05em;color:#60727E}
+.brand{display:flex;align-items:center;gap:7px;font-weight:650;color:#1A4D69}
+.brand svg{width:21px;height:21px}
+.brand .slash{opacity:.35}
+.kicker{font-family:var(--mono);font-size:8px;font-weight:700;letter-spacing:.13em;color:#28708C}
+h1{margin:0;font-size:53px;line-height:1.1;letter-spacing:.02em;font-weight:760}
+h2{margin:0;font-size:25px;line-height:1.2;letter-spacing:.025em;font-weight:740}
+h3{margin:0;font-size:14px;line-height:1.35;font-weight:680;letter-spacing:.02em}
+p{margin:0}
+.small{font-size:9.5px;line-height:1.65;color:#5D6D78}
+.num{font-family:var(--mono);font-weight:750;letter-spacing:-.05em}
+.pagehead{display:flex;align-items:flex-end;gap:10px;border-bottom:2px solid #102F46;padding-bottom:11px;margin-bottom:14px}
+.pagehead .pn{font-family:var(--mono);font-size:29px;line-height:1;color:#B36629;font-weight:750;letter-spacing:-.05em}
+.pagehead .pt{font-family:var(--mono);font-size:7.4px;font-weight:700;letter-spacing:.13em;color:#2A6983;margin-left:auto;padding-bottom:4px}
+.pagehead p{font-size:10px;color:#60727D;margin-left:8px;padding-bottom:2px}
+/* cover */
+.cover{position:relative;overflow:hidden;background:radial-gradient(510px 340px at 94% 20%,rgba(31,116,153,.35),transparent 72%),radial-gradient(440px 350px at 4% 0%,rgba(245,186,97,.09),transparent 75%),linear-gradient(138deg,#05192B 0%,#092640 58%,#0D3A58 100%);color:#EEF5FA;padding:31px 38px 27px}
+.cover::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.047) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.047) 1px,transparent 1px);background-size:36px 36px;-webkit-mask-image:linear-gradient(100deg,rgba(0,0,0,.7),rgba(0,0,0,.25) 58%,rgba(0,0,0,.6));mask-image:linear-gradient(100deg,rgba(0,0,0,.7),rgba(0,0,0,.25) 58%,rgba(0,0,0,.6))}
+.cover>*{position:relative;z-index:1}
+.cover .brandrow{color:#BBD4E3}
+.cover .brand{color:#F0F7FB}
+.cover .ed{font-family:var(--mono);font-size:7.6px;letter-spacing:.08em;border:1px solid rgba(245,186,97,.42);border-radius:999px;padding:5px 9px;color:#F5BA61}
+.cover .kicker{color:#79CBD5;margin-top:42px}
+.cover h1{font-size:56px;margin-top:9px;line-height:1.11}
+.cover h1 em{font-style:normal;color:#F5BA61}
+.cover .lede{font-size:16px;line-height:1.65;color:#BFD6E4;margin-top:13px;max-width:600px}
+.hero-say{margin-top:22px;padding:16px 19px 17px;border:1px solid rgba(111,203,214,.28);border-left:3px solid var(--amber);border-radius:0 12px 12px 0;background:rgba(255,255,255,.05)}
+.hero-say .hl{font-family:var(--mono);font-size:7.8px;font-weight:700;letter-spacing:.12em;color:#78CAD5;margin-bottom:6px}
+.hero-say .quote{font-size:25px;line-height:1.45;letter-spacing:.02em;font-weight:550;color:#F3F8FC}
+.hero-say .quote b{color:#F5BA61;font-weight:650}
+.hero-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:19px}
+.hm{padding:10px 11px 9px;border:1px solid rgba(255,255,255,.14);border-radius:9px;background:rgba(255,255,255,.045)}
+.hm b{display:block;font-family:var(--mono);font-size:25px;line-height:1;font-weight:750;letter-spacing:-.04em;color:#F5BA61}
+.hm span{display:block;margin-top:5px;font-size:8.5px;line-height:1.3;color:#B9D0DF}
+.cover-direction{margin-top:14px;padding:13px 15px 12px;border-radius:12px;background:rgba(7,28,46,.5);border:1px solid rgba(111,203,214,.23)}
+.cd-top{display:flex;justify-content:space-between;align-items:center}
+.cd-top .lab{font-family:var(--mono);font-size:7.6px;font-weight:700;letter-spacing:.11em;color:#79CBD5}
+.cd-top .verdict{font-size:11px;font-weight:650;color:#F5BA61;border:1px solid rgba(245,186,97,.4);border-radius:999px;padding:4px 10px;background:rgba(245,186,97,.08)}
+.cover-direction p{margin-top:6px;font-size:16.5px;line-height:1.55;color:#ECF5FA;letter-spacing:.015em}
+.cover-direction p b{color:#F5BA61;font-weight:650}
+.cover-direction p em{font-style:normal;color:#9ADDE4}
+.cd-tags{display:flex;gap:7px;margin-top:8px;flex-wrap:wrap}
+.cd-tags span{font-size:8.3px;line-height:1;color:#BFD9E7;border:1px solid rgba(255,255,255,.16);border-radius:5px;padding:5px 7px}
+.cover .foot{display:flex;justify-content:space-between;gap:10px;margin-top:22px;padding-top:9px;border-top:1px solid rgba(255,255,255,.14);font-size:8px;line-height:1.45;color:#92AFC1}
+.cover .foot b{color:#C5D8E4;font-weight:500}
+.cover-index{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:20px}
+.ci{padding:10px 10px 9px;border-top:2px solid rgba(245,186,97,.6);background:rgba(255,255,255,.04);border-radius:0 0 7px 7px}
+.ci span{display:block;font-family:var(--mono);font-size:8px;font-weight:700;letter-spacing:.09em;color:#F5BA61}
+.ci b{display:block;margin-top:4px;font-size:11px;line-height:1.3;font-weight:620;color:#EEF7FB}
+.ci p{margin-top:4px;font-size:8.1px;line-height:1.52;color:#AECBDB}
+/* paper pages */
+.box{border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.55);padding:11px 13px}
+.box.green{border-color:rgba(12,119,105,.18);background:rgba(220,235,229,.6)}
+.box.warm{border-color:rgba(145,99,33,.2);background:rgba(240,230,213,.7)}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.callout{border-left:3px solid var(--amber);background:#F5E8CD;padding:8px 10px;border-radius:0 7px 7px 0;font-size:9px;line-height:1.55;color:#5C4527}
+.pill{display:inline-flex;align-items:center;padding:3px 7px;border:1px solid currentColor;border-radius:999px;font-size:8px;line-height:1;color:#1A607B;background:rgba(255,255,255,.35);white-space:nowrap}
+.kv{display:grid;grid-template-columns:70px 1fr;gap:4px 8px;margin-top:8px;font-size:9.5px;line-height:1.48;color:#425969}
+.kv dt{font-weight:650;color:#194962}.kv dd{margin:0}
+.flow{display:flex;align-items:center;flex-wrap:wrap;gap:4px;margin:12px 0 13px;font-family:var(--mono);font-size:7.2px;font-weight:600;letter-spacing:.01em;color:#17546D;white-space:nowrap}
+.flow span{padding:5px 7px;border:1px solid rgba(20,80,109,.16);border-radius:5px;background:rgba(255,255,255,.53)}
+.flow i{font-style:normal;color:#A06A32}
+.jobs-board{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.jcol{border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.5);padding:8px 8px 7px;min-width:0}
+.jcol h4{margin:0 0 5px;font-size:10px;color:#155577;display:flex;justify-content:space-between}
+.jcol h4 span{font-family:var(--mono);font-size:12px;color:#A35E29}
+.job-title{margin:0 0 5px;padding-bottom:5px;border-bottom:1px solid rgba(10,32,53,.1)}
+.job-title b{display:block;font-size:8.7px;line-height:1.35;font-weight:650;color:#173B52}
+.job-title em{display:block;font-style:normal;font-size:7.5px;line-height:1.35;color:#657986;margin-top:2px}
+/* page 3 */
+.bars{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.55)}
+.barline{display:grid;grid-template-columns:95px 1fr 26px;align-items:center;gap:7px;margin-top:7px;font-size:9px;line-height:1.2;color:#365567}
+.barline .track{height:9px;border-radius:5px;background:rgba(20,83,113,.11);overflow:hidden}
+.barline .track i{display:block;height:100%;border-radius:5px;background:#1A6888}
+.barline b{font-family:var(--mono);font-size:10px;text-align:right;color:#1B4E67}
+.barlist{margin:7px 0 0;padding:0;list-style:none}
+.insight{padding:11px 12px;border-left:3px solid var(--teal);background:rgba(255,255,255,.5);border-radius:0 8px 8px 0}
+.insight b{display:block;font-size:11px;margin-bottom:4px;color:#0C5148}
+.insight p{font-size:9px;line-height:1.6;color:#425B5B}
+.quote-card{padding:22px 15px 11px;position:relative;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.55);font-size:10px;line-height:1.65;color:#2A4B5F}
+.quote-card::before{content:"“";position:absolute;top:0;left:8px;font:700 30px Georgia,serif;color:#C8AD85;line-height:1}
+.quote-card .src{display:block;margin-top:5px;font-family:var(--mono);font-size:7.4px;color:#76848C;letter-spacing:.02em}
+.quote-card b{font-weight:650;color:#174760}
+ /* page 4 */
+.outputs{display:grid;grid-template-columns:1fr 1fr;gap:7px 10px;margin-top:10px}
+.out{display:grid;grid-template-columns:27px 1fr;gap:8px;padding:8px 9px;border-radius:8px;border:1px solid var(--line);background:rgba(255,255,255,.55)}
+.out .on{font-family:var(--mono);font-size:10px;font-weight:750;color:#B7682A}
+.out b{display:block;font-size:9.8px;line-height:1.35;font-weight:650;color:#173D54}
+.out span{display:block;margin-top:3px;font-size:8.4px;line-height:1.45;color:#5C6E79}
+.plan{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:9px}
+.week{padding:9px 9px 8px;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.52)}
+.week .wk{font-family:var(--mono);font-size:9px;font-weight:700;color:#9A5D22}
+.week h4{margin:3px 0 5px;font-size:10px;line-height:1.3;color:#163F56}
+.week p{font-size:8.3px;line-height:1.5;color:#536875}
+.metricline{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px}
+.metricline span{font-size:8px;line-height:1.25;color:#22596D;background:rgba(255,255,255,.56);border:1px solid rgba(26,86,113,.14);border-radius:5px;padding:4px 6px}
+.sharebox{padding:13px 15px;border-radius:10px;background:#0B2A45;color:#E9F2F8;margin-top:12px}
+.sharebox .lab{font-family:var(--mono);font-size:7.6px;letter-spacing:.12em;font-weight:700;color:#77CAD5}
+.sharebox p{font-size:12.3px;line-height:1.55;margin-top:5px;color:#E8F2F8}
+.sharebox b{color:#F5BA61;font-weight:600}
+.footnote{display:flex;justify-content:space-between;gap:12px;margin-top:11px;padding-top:7px;border-top:1px solid var(--line);font-size:7.8px;line-height:1.5;color:#71808A}
+.footnote b{color:#485E6B;font-weight:600}
+@media screen{.cover-mode .page:not(.cover),.single-mode .page:not(.active-page){display:none}.cover-mode .page{margin-bottom:0}.single-mode .active-page{margin-bottom:0}}
+@page{size:A4 portrait;margin:0}
+@media print{html,body{background:#F3EFE6;width:793px}.page{margin:0;break-after:page}.page:last-child{break-after:auto}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+.sourcing-hero h1{font-size:43px;line-height:1.12;margin-top:8px}
+.sourcing-hero .sub{font-size:14px;line-height:1.5;color:#516A78;margin-top:8px}
+.sourcing-hero .sub b{color:#0A665B;font-weight:650}
+.pillars{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:13px}
+.pillar{padding:10px 11px 9px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.55)}
+.pillar h3{font-size:11px;margin-bottom:5px;color:#17536C}
+.pillar.ok{background:rgba(220,235,229,.73);border-color:rgba(12,119,105,.18)}
+.pillar.ok h3{color:#0A685B}.pillar.warn{background:rgba(241,231,214,.8);border-color:rgba(145,99,33,.18)}.pillar.warn h3{color:#8D5B22}.pillar.no{background:rgba(240,223,215,.62);border-color:rgba(160,66,37,.18)}.pillar.no h3{color:#8F4229}
+.pillar ul{margin:0;padding-left:12px}.pillar li{font-size:8.5px;line-height:1.55;color:#4C626E;margin:3px 0}
+.sourcing-loop{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin-top:11px;font-size:7.5px;font-weight:650;color:#15516B;white-space:nowrap}
+.sourcing-loop span{border:1px solid rgba(20,80,109,.16);border-radius:5px;padding:5px 7px;background:rgba(255,255,255,.55)}
+.sourcing-loop i{color:#A46A2D;font-style:normal}
+.agent-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:8px}
+.agent-card{padding:8px 9px 7px;border:1px solid rgba(12,70,108,.12);border-radius:8px;background:rgba(255,255,255,.55)}
+.agent-card .aid{font-family:var(--mono);font-size:6.8px;color:#2A6B83;letter-spacing:.03em;overflow-wrap:anywhere;line-height:1.25}
+.agent-card b{display:block;margin-top:2px;font-size:11px;color:#123E56}
+.agent-card p{margin:3px 0 4px;font-size:8.1px;line-height:1.45;color:#46606E}
+.agent-card span{display:block;font-size:7.5px;line-height:1.35;color:#9A4B2D}
+.answer-bar{margin-top:12px;padding:11px 13px;border-radius:9px;background:#0B2A45;color:#E6F0F7}
+.answer-bar .k{font-family:var(--mono);font-size:7.3px;letter-spacing:.11em;color:#7ACBD5;font-weight:700}
+.answer-bar p{font-size:13px;line-height:1.55;margin-top:4px}
+.answer-bar b{color:#F5BA61;font-weight:600}
+.cluster-card{margin-top:4px;padding:6px 10px 6px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.55)}
+.cc-head{display:flex;align-items:center;gap:7px}
+.cc-head b{font-size:13px;color:#123C55}.cc-head em{margin-left:auto;font-style:normal;font-family:var(--mono);font-size:7.5px;color:#72828C}
+.cc-sub{font-size:8.2px;line-height:1.45;color:#687B86;margin-top:3px}
+.cc-signals{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.cc-signals span{font-size:7.7px;color:#1C5872;border:1px solid rgba(24,85,112,.15);background:rgba(255,255,255,.45);border-radius:4px;padding:3px 5px;line-height:1}
+.cc-bottom{display:grid;grid-template-columns:1fr 1.15fr;gap:10px;margin-top:4px}
+.cc-bottom b{font-size:8px;color:#1D4F68}
+.cc-bottom ul{margin:2px 0 0;padding-left:11px}.cc-bottom li{font-size:7.8px;line-height:1.36;color:#4B616E}
+.cc-query code{display:block;margin-top:3px;padding:4px 5px;background:#0D2B44;color:#C9E5EC;border-radius:4px;font-family:var(--mono);font-size:6.8px;line-height:1.45;overflow-wrap:anywhere}
+.cc-query p{font-size:7.7px;line-height:1.45;color:#546A77;margin-top:4px}
+.week4{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:8px}
+.w4{padding:9px;border-radius:8px;border:1px solid var(--line);background:rgba(255,255,255,.55)}
+.w4 em{font-family:var(--mono);font-size:8px;font-style:normal;font-weight:700;color:#A05C22}
+.w4 b{display:block;font-size:10px;margin:3px 0 4px;color:#18425A}.w4 p{font-size:8.1px;line-height:1.5;color:#536875}
+.gatechips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.gatechips span{font-size:7.8px;line-height:1.2;color:#1A5B70;background:rgba(255,255,255,.55);border:1px solid rgba(22,86,110,.14);border-radius:4px;padding:4px 6px}
+.learning{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:9px}
+.learnbox{padding:10px 11px;border-radius:9px;border:1px solid var(--line);background:rgba(255,255,255,.55)}
+.learnbox b{display:block;font-size:10px;color:#18425A}.learnbox p{font-size:8.4px;line-height:1.55;color:#526976;margin-top:4px}
+.learnbox code{background:#E9E5DB;padding:1px 3px;border-radius:3px;font-size:7.5px}
+.outro{margin-top:10px;padding:10px 12px;border-radius:9px;background:#0B2A45;color:#E8F2F8;font-size:11px;line-height:1.55}
+.outro b{color:#F5BA61}
+.asset-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:7px}
+.asset{padding:8px 9px 7px;border:1px solid var(--line);border-radius:7px;background:rgba(255,255,255,.55)}
+.asset code{display:block;font-family:var(--mono);font-size:7px;line-height:1.4;color:#1C6078;overflow-wrap:anywhere}
+.asset b{display:block;margin-top:3px;font-size:8.6px;line-height:1.4;color:#173E55}
+.asset span{display:block;margin-top:3px;font-size:7.8px;line-height:1.45;color:#5D6E78}
+</style></head><body>
+<!-- PAGE 1 -->
+<section class="page pad sourcing-hero">
+  <div class="brandrow"><div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="17" fill="#165579"/><polygon points="32,12 49,22 49,42 32,52 15,42 15,22" fill="none" stroke="#EDF6FB" stroke-width="2.6" stroke-linejoin="round"/><circle cx="32" cy="26" r="3.6" fill="#F5BA61"/><circle cx="24.5" cy="38" r="3.2" fill="#EDF6FB"/><circle cx="39.5" cy="38" r="3.2" fill="#EDF6FB"/></svg><span>人人AI</span><span class="slash">/</span><span>智慧工厂</span></div><span class="ed" style="font-family:var(--mono);font-size:7px;color:#8C99A0">SOURCING PLAYBOOK · 2026-12-22</span></div>
+  <div class="kicker" style="margin-top:27px">FROM HIRING INSIGHT TO TALENT SOURCING / CONSENT-FIRST</div>
+  <h1>能帮他们找到<br>这些人吗？</h1>
+  <p class="sub"><b>能帮到“人才地图 → 搜索 → 自荐/内推 → 匹配 → 面试验证 → Outcome”这一整段；</b><br>不能绕过同意，直接把私人简历库或联系方式交出去。</p>
+  <div class="pillars">
+    <div class="pillar ok"><h3>现在就能做</h3><ul><li>5 条人才画像与能力词典</li><li>布尔搜索词 × 渠道地图</li><li>候选人自荐/内推入口契约</li><li>可解释匹配 + 面试 rubric</li><li>触达文案 + 漏斗指标</li><li>AEL 合规门禁 + Outcome 学习</li></ul></div>
+    <div class="pillar warn"><h3>需要授权 / 前提</h3><ul><li>候选人明示同意或被授权数据</li><li>ATS / CRM 或自建 consent 数据表</li><li>由招聘方/授权 HR 对外联系</li><li>岗位 headcount 与面试流程由人给</li><li>渠道活动与隐私条款需审</li></ul></div>
+    <div class="pillar no"><h3>不会做 / 不能承诺</h3><ul><li>不抓私域简历、通讯录、私人群组</li><li>不买卖简历、不人肉、不自动群发</li><li>不编造薪资/headcount/内推承诺</li><li>不按性别/年龄等敏感属性筛人</li><li>不保证“找到”或“录用”</li></ul></div>
+  </div>
+  <div class="sourcing-loop"><span>公开人才地图</span><i>→</i><span>自荐 / 内推</span><i>→</i><span>明示同意</span><i>→</i><span>可解释匹配</span><i>→</i><span>面试验证</span><i>→</i><span>Offer</span><i>→</i><span>Outcome</span><i>→</i><span>Playbook vN</span></div>
+  <h3 style="margin-top:15px">智能体能做哪些事 · 8 个岗位角色</h3>
+  <div class="agent-grid"><div class="agent-card"><div class="aid">sourcing_strategist</div><b>寻源策略师</b><p>岗位簇 → 人才画像 → 寻源 Brief</p><span>✕ 不直接联系候选人，不承诺 headcount</span></div><div class="agent-card"><div class="aid">channel_scout</div><b>渠道侦察</b><p>公开实验室/会议/竞赛/开源/活动地图</p><span>✕ 不抓私域联系方式和私人群组</span></div><div class="agent-card"><div class="aid">candidate_intake</div><b>自荐 / 内推入口</b><p>候选人主动提交、明示同意、撤回</p><span>✕ 不替候选人填表，不擅存简历</span></div><div class="agent-card"><div class="aid">match_agent</div><b>匹配 Agent</b><p>技能/项目/城市/意向的可解释匹配</p><span>✕ 不用性别/年龄等敏感属性，不自动拒绝</span></div><div class="agent-card"><div class="aid">outreach_writer</div><b>触达文案 Agent</b><p>经授权的招聘方话术、活动邀约</p><span>✕ 不冒充大疆 HR，不群发骚扰</span></div><div class="agent-card"><div class="aid">interview_designer</div><b>面试设计 Agent</b><p>岗位簇的题单、评分 rubric、追问</p><span>✕ 不产生最终录用决定</span></div><div class="agent-card"><div class="aid">auditor</div><b>招聘审计 Agent</b><p>来源/同意/PII/公平/口径 Gate</p><span>✕ 不写结论，不替人签字</span></div><div class="agent-card"><div class="aid">outcome_analyst</div><b>结果分析 Agent</b><p>漏斗、校准、Playbook 版本建议</p><span>✕ 无真实 Outcome 不自改权重或宣称有效</span></div></div>
+  <div class="answer-bar"><div class="k">SHORT ANSWER / 一句话</div><p>我们不是直接交出一串简历；而是把 <b>“找谁、去哪找、如何合规触达、怎么验证、如何越做越准”</b> 做成一套可运行、可学习的系统。</p></div>
+  <div class="footnote" style="margin-top:12px"><span><b>边界：</b>本 Playbook 为案例模拟，不代表大疆官方招聘流程；候选人数据必须经同意后进入。</span><span>人人AI · 智慧工厂<br>SwarmLoop / AEL / BEWM</span></div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page pad">
+  <div class="pagehead"><span class="pn">01</span><h2>五条人才画像 · 去哪里找</h2><span class="pt">PERSONAS &amp; SOURCING MAP</span></div>
+  <p class="small">画像由 15 个官方热招岗位（D01）按能力主题推演，<b>不是大疆官方招聘标准</b>；搜索词是公开人才信号的起点，不是用来抓取个人联系方式。主题可重叠；人数是我们建议的寻源重点，不是官方 headcount。</p>
+  <div class="cluster-card"><div class="cc-head"><span class="pill">核心</span><b>空间智能 / 世界模型</b><em>2 个热招岗位</em></div>
+      <div class="cc-sub">空间智能基础模型算法工程师 / 世界模型算法工程师</div><div class="cc-signals"><span>3DGS/4DGS · NeRF</span><span>多视图几何 · SLAM</span><span>C++/PyTorch/CUDA</span><span>空间基础模型 · 场景编辑</span><span>log2world · 强化学习仿真</span></div><div class="cc-bottom"><div><b>去哪找（公开线索）</b><ul><li>三维视觉 / 图形学 / 机器人 / 具身智能实验室</li><li>CVPR/ICCV/ECCV/SIGGRAPH/ICRA/IROS/CoRL 公开论文线索</li><li>3DGS/NeRF/SLAM 开源项目（公开渠道）</li><li>RoboMaster/机器人类竞赛（官方有专属通道）</li></ul></div><div class="cc-query"><b>布尔搜索起点</b><code>("3DGS" OR "4DGS" OR "NeRF" OR "SLAM" OR "多视图几何" OR "世界模型" OR "空间智能") AND ("C++" OR "PyTorch" OR "CUDA")</code><p><b>看什么证据：</b>3D 重建/世界模型项目 · 论文/专利或开源 repo · 仿真→实机 demo · 可复现的误差指标</p></div></div></div><div class="cluster-card"><div class="cc-head"><span class="pill">核心</span><b>端侧 AI / OS / 推理部署</b><em>4 个热招岗位</em></div>
+      <div class="cc-sub">大模型推理部署算法工程师 / 空间智能 OS 工程师 / 空间智能应用开发工程师 / 端侧 AI 系统工程师</div><div class="cc-signals"><span>量化/剪枝/蒸馏 · 推理图</span><span>TensorRT/ONNX/TVM/MLIR</span><span>C++/Linux/RTOS/BSP</span><span>NPU/DSP/异构计算</span><span>内存/时延/功耗 profiling</span></div><div class="cc-bottom"><div><b>去哪找（公开线索）</b><ul><li>嵌入式 / 操作系统 / 编译器 / 高性能计算实验室</li><li>电子设计/智能车/操作系统/编译器类竞赛</li><li>Linux/RTOS/推理框架开源社区（公开渠道）</li><li>芯片/终端厂商与终端侧推理项目</li></ul></div><div class="cc-query"><b>布尔搜索起点</b><code>("TensorRT" OR "ONNX" OR "MLIR" OR "TVM" OR "NPU" OR "DSP" OR "RTOS" OR "BSP") AND ("量化" OR "蒸馏" OR "推理" OR "端侧" OR "嵌入式")</code><p><b>看什么证据：</b>真实设备上的推理优化 · kernel/compiler/RTOS/BSP 项目 · 端侧功耗/时延/内存报告 · 可运行的开源 PR</p></div></div></div><div class="cluster-card"><div class="cc-head"><span class="pill">核心</span><b>数据闭环 / Agent</b><em>3 个热招岗位</em></div>
+      <div class="cc-sub">Agent 智能作业算法工程师 / 机器学习算法工程师 / 数据闭环与自动标注算法工程师</div><div class="cc-signals"><span>Planner/Reasoner · Tool-Use</span><span>主动学习 · 自动标注</span><span>数据质量 · 长尾挖掘</span><span>多模态 · 强化学习</span><span>真值生成 · 数据飞轮</span></div><div class="cc-bottom"><div><b>去哪找（公开线索）</b><ul><li>Agent / 多模态 / 大模型 / 数据引擎实验室</li><li>NeurIPS/ICML/ICLR/CVPR/ACL/EMNLP 公开论文线索</li><li>GitHub 上的 Agent/主动学习/标注项目（公开渠道）</li><li>算法竞赛/开源社区</li></ul></div><div class="cc-query"><b>布尔搜索起点</b><code>("数据飞轮" OR "主动学习" OR "自动标注" OR "长尾" OR "Tool-Use" OR "Planner" OR "Reasoner" OR "VLA") AND ("Agent" OR "大模型" OR "强化学习")</code><p><b>看什么证据：</b>Agent/工具调用任务评测 · 自动标注/数据闭环 demo · 长尾主动采样报告 · 防作弊与 eval 设计</p></div></div></div><div class="cluster-card"><div class="cc-head"><span class="pill">支撑</span><b>AI 软件 / 平台底座</b><em>5 个热招岗位</em></div>
+      <div class="cc-sub">后端开发工程师（深圳） / AI DevOps 工程师 / AI全栈开发工程师（深圳） / C++开发工程师（北京） / 大前端开发工程师</div><div class="cc-signals"><span>C++/后端/前端</span><span>DevOps/云原生</span><span>AI 工具链/Agent 平台</span><span>系统设计/性能优化</span><span>跨端体验/质量</span></div><div class="cc-bottom"><div><b>去哪找（公开线索）</b><ul><li>计算机/软件工程实验室</li><li>开源贡献（公开渠道）、ACM/ICPC、黑客松</li><li>校园技术社团与工程实践社区</li></ul></div><div class="cc-query"><b>布尔搜索起点</b><code>("DevOps" OR "后端" OR "全栈" OR "C++" OR "前端") AND ("AI" OR "云原生" OR "平台" OR "工程效能")</code><p><b>看什么证据：</b>高可用系统或平台项目 · 性能/稳定性指标 · 开发工具/Agent 平台项目 · 开源 PR</p></div></div></div><div class="cluster-card"><div class="cc-head"><span class="pill">特殊计划</span><b>数字管理构建者</b><em>1 个热招岗位</em></div>
+      <div class="cc-sub">数字管理研发工程师（深圳）</div><div class="cc-signals"><span>运筹优化 · 供应链</span><span>需求预测 · 库存/分仓/路线规划</span><span>SQL/Python/数据分析</span><span>业务建模/咨询</span><span>AI 工具使用</span></div><div class="cc-bottom"><div><b>去哪找（公开线索）</b><ul><li>工业工程/运筹/管理科学/统计/计算机交叉背景</li><li>企业数字化/咨询/供应链实习</li><li>官方说明：理工科背景优先</li></ul></div><div class="cc-query"><b>布尔搜索起点</b><code>("运筹优化" OR "供应链" OR "库存分配" OR "路线规划" OR "需求预测" OR "工业工程") AND ("Python" OR "SQL" OR "数据分析")</code><p><b>看什么证据：</b>优化/预测项目 · 业务建模与数据分析报告 · 实际降本提效案例 · 可验证的规则/代码</p></div></div></div>
+  <div class="footnote"><span><b>用法：</b>3 个核心簇做叙事与渠道，平台簇保障工程底座，数字管理簇做差异化；所有候选人先走自荐/内推/授权入口。官方通道：RoboMaster/RC、实习生、2027 拓疆者校招。</span><span>示例：空间智能画像 → 空间智能 / 世界模型（score=0.6981；仅合成 demo）</span></div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page pad">
+  <div class="pagehead"><span class="pn">02</span><h2>怎么开始，怎么越用越会</h2><span class="pt">03 / 30-DAY SOURCING &amp; LEARNING LOOP</span></div>
+  <p class="small">不先做“全员简历抓取”。先做一个 30 天、可回滚的 consent-first 寻源实验：只以公开内容和候选人主动同意为入口。</p>
+  <div class="week4">
+    <div class="w4"><em>W1 / SETUP</em><b>口径与入口</b><p>确认 5 画像/3 核心簇；上线自荐+内推表单（同意、用途、期限、撤回）；建漏斗指标与基线；指定 human owner。</p></div>
+    <div class="w4"><em>W2 / MAP</em><b>公开人才地图</b><p>按簇列实验室/会议/竞赛/开源/活动；发布 3 篇技术叙事；RoboMaster/实习生通道导流。只做公开线索，不抓私人联系。</p></div>
+    <div class="w4"><em>W3 / CONNECT</em><b>授权的轻触达</b><p>由招聘方发出活动邀请/内容；候选人主动报名后才入库。2 场闭门分享或挑战赛，以学习意愿为第一信号。</p></div>
+    <div class="w4"><em>W4 / REVIEW</em><b>漏斗与校准</b><p>看每簇有效自荐、同意率、初筛/面试通过、周期。若某簇无合格池，改画像/渠道或停；把数据写成 Outcome。</p></div>
+  </div>
+  <div class="learning">
+    <div class="learnbox"><b>Consent-first 数据流</b><p>候选人主动提交 → 明示同意（仅限本招聘项目）→ 最小字段 → 仅授权 HR 可见 → 匹配建议 → 候选人可撤回/删除 → 到期清理。<b>不做</b>：未同意采集、自动外呼、把匹配当录用决定。</p><div class="gatechips"><span>官方证据可回源</span><span>候选人明示同意</span><span>最小化个人信息</span><span>不做敏感属性歧视</span><span>不伪造薪资/headcount</span><span>人工复核才放行</span><span>Outcome 可回放</span></div></div>
+    <div class="learnbox"><b>Playbook 怎么“越用越会”</b><p>v1 是依据 15 条官方热招岗位的初始 Playbook（当前 <b>无真实 Outcome，不升级</b>）。当 30 天漏斗回来：<code>contacted → replies → screens → interviews → offers → accepts</code> 聚合成匿名 Outcome → Beta 后验 → 人工审 → v2。只用允许的结论，不改 consent/AEL 门槛。</p><p>入口：<code>python3 -m jobintel.sourcing --outcomes outcomes.json</code>（需要真实同意数据；无数据时只输出 v1）。</p></div>
+  </div>
+  <h3 style="margin-top:15px">本轮不是一次性回答：沉淀成项目资产</h3>
+  <div class="asset-grid">
+    <div class="asset"><code>sourcing_playbook.json</code><b>v1 · 5 条画像</b><span>8 个 Agent 分工、consent 契约、outcome schema、版本历史。</span></div>
+    <div class="asset"><code>sourcing_outcomes_template.json</code><b>漏斗最小心跳</b><span>contacted → replies → screens → interviews → offers → accepts；必须 consent_verified。</span></div>
+    <div class="asset"><code>apply_outcomes()</code><b>安全学习入口</b><span>按 cluster×channel 做 Beta 后验；n&lt;5 标 insufficient；v2 只提案，人审才生效。</span></div>
+    <div class="asset"><code>tests/test_sourcing.py</code><b>护栏有测试</b><span>无同意不接收、replies≤contacted、敏感属性不参与；无真实数据仍不宣称有效。</span></div>
+  </div>
+  <div class="learning" style="margin-top:9px">
+    <div class="learnbox"><b>下一轮 v1 → v2 怎么改</b><p>① 真实 Outcome 按 cluster × channel 聚合，先过 consent 审计；② 每个数字来自招聘系统/活动后台，不手填拍脑袋；③ <code>apply_outcomes</code> 只产 <b>proposal</b>：Beta 后验 + 95% CI，样本 n&lt;5 标 insufficient；④ 人审后只改渠道笔记/触达变体/优先级，不改 consent 与 AEL Gate。</p></div>
+    <div class="learnbox"><b>这个项目给系统留下的可复用经验</b><p>① 先有需求卡与证据，再谈找真人；② 没授权/没同意 → 输出缺口与下一步数据请求，而不是名单；③ 每次项目都落 <code>playbook + outcome template + tests</code>，下次从模板起稿；④ “变准”只能由可回放的 Outcome 证明，不能由 Agent 自说自话。</p></div>
+  </div>
+  <div class="callout" style="margin-top:8px"><b>泛化模板 enterprise_hiring_sourcing_v1：</b>DemandSpec → RolePersonas → SourcingMap → ConsentIntake → ExplainableMatch → InterviewRubric → OutcomeLedger → PlaybookVersion。<b>换公司/岗位只换数据与权重；consent、隐私、敏感属性与 AEL 门槛不换。</b></div>
+  <div class="outro"><b>给朋友的一句话：</b>这套系统不能替你偷偷“搜到简历”，但它能把大疆这类招聘需求变成一张可执行的人才地图：先找对人群，再让对的人主动来；用同意、证据和 Outcome 让寻源越来越准。</div>
+  <div class="footnote"><span><b>状态：</b>v1 是 draft_for_human_review；缺真实候选人数据与真实招聘 Outcome。</span><span>3 页寻源作战包 · 2026-12-22<br>人人AI · 智慧工厂</span></div>
+</section>
+<script>
+const qp=new URLSearchParams(location.search);
+if(qp.get('page')){document.body.classList.add('single-mode');const n=Number(qp.get('page'));[...document.querySelectorAll('.page')].forEach((p,i)=>{if(i+1===n)p.classList.add('active-page')});}
+</script>
+</body></html>

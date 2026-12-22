@@ -1,0 +1,382 @@
+[
+  {
+    "demo_id": "synthetic_spatial",
+    "label": "合成画像 · 空间智能",
+    "profile_text": "多视图几何 3DGS 4DGS NeRF SLAM C++ PyTorch CUDA 三维重建 机器人 世界模型 仿真 实验室 论文",
+    "top_cluster": {
+      "cluster_id": "spatial_world",
+      "cluster_name": "空间智能 / 世界模型",
+      "score": 0.6981,
+      "keyword_hit_score": 1.0,
+      "matched_terms": [
+        "3dgs",
+        "4dgs",
+        "nerf",
+        "slam",
+        "多视图",
+        "cuda",
+        "pytorch",
+        "三维重建",
+        "世界模型",
+        "仿真"
+      ],
+      "vector_similarity": 0.137364,
+      "evidence": "合成画像命中 10 个信号词：3dgs, 4dgs, nerf, slam, 多视图, cuda, pytorch, 三维重建, 世界模型, 仿真",
+      "note": "仅 demo：非真人，不用于招聘决定"
+    },
+    "all_scores": [
+      {
+        "cluster_id": "spatial_world",
+        "cluster_name": "空间智能 / 世界模型",
+        "score": 0.6981,
+        "keyword_hit_score": 1.0,
+        "matched_terms": [
+          "3dgs",
+          "4dgs",
+          "nerf",
+          "slam",
+          "多视图",
+          "cuda",
+          "pytorch",
+          "三维重建",
+          "世界模型",
+          "仿真"
+        ],
+        "vector_similarity": 0.137364,
+        "evidence": "合成画像命中 10 个信号词：3dgs, 4dgs, nerf, slam, 多视图, cuda, pytorch, 三维重建, 世界模型, 仿真",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "ai_platform",
+        "cluster_name": "AI 软件 / 平台底座",
+        "score": 0.13,
+        "keyword_hit_score": 0.2,
+        "matched_terms": [
+          "c++"
+        ],
+        "vector_similarity": -0.027945,
+        "evidence": "合成画像命中 1 个信号词：c++",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "edge_ai_os",
+        "cluster_name": "端侧 AI / OS / 推理部署",
+        "score": 0.009,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": 0.025715,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "data_loop_agent",
+        "cluster_name": "数据闭环 / Agent",
+        "score": 0.0,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": -0.019957,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "digital_builder",
+        "cluster_name": "数字管理构建者",
+        "score": 0.0,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": -0.075517,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      }
+    ]
+  },
+  {
+    "demo_id": "synthetic_edge",
+    "label": "合成画像 · 端侧AI/OS",
+    "profile_text": "Linux RTOS BSP TensorRT ONNX NPU DSP 量化 蒸馏 C++ 端侧 嵌入式 推理 编译器 内存 时延 功耗",
+    "top_cluster": {
+      "cluster_id": "edge_ai_os",
+      "cluster_name": "端侧 AI / OS / 推理部署",
+      "score": 0.7088,
+      "keyword_hit_score": 1.0,
+      "matched_terms": [
+        "linux",
+        "rtos",
+        "bsp",
+        "tensorrt",
+        "onnx",
+        "npu",
+        "dsp",
+        "量化",
+        "蒸馏",
+        "编译器",
+        "端侧",
+        "嵌入式",
+        "推理",
+        "内存",
+        "时延",
+        "功耗"
+      ],
+      "vector_similarity": 0.168052,
+      "evidence": "合成画像命中 16 个信号词：linux, rtos, bsp, tensorrt, onnx, npu, dsp, 量化, 蒸馏, 编译器, 端侧, 嵌入式, 推理, 内存, 时延, 功耗",
+      "note": "仅 demo：非真人，不用于招聘决定"
+    },
+    "all_scores": [
+      {
+        "cluster_id": "edge_ai_os",
+        "cluster_name": "端侧 AI / OS / 推理部署",
+        "score": 0.7088,
+        "keyword_hit_score": 1.0,
+        "matched_terms": [
+          "linux",
+          "rtos",
+          "bsp",
+          "tensorrt",
+          "onnx",
+          "npu",
+          "dsp",
+          "量化",
+          "蒸馏",
+          "编译器",
+          "端侧",
+          "嵌入式",
+          "推理",
+          "内存",
+          "时延",
+          "功耗"
+        ],
+        "vector_similarity": 0.168052,
+        "evidence": "合成画像命中 16 个信号词：linux, rtos, bsp, tensorrt, onnx, npu, dsp, 量化, 蒸馏, 编译器, 端侧, 嵌入式, 推理, 内存, 时延, 功耗",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "ai_platform",
+        "cluster_name": "AI 软件 / 平台底座",
+        "score": 0.1671,
+        "keyword_hit_score": 0.2,
+        "matched_terms": [
+          "c++"
+        ],
+        "vector_similarity": 0.106077,
+        "evidence": "合成画像命中 1 个信号词：c++",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "digital_builder",
+        "cluster_name": "数字管理构建者",
+        "score": 0.0862,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": 0.246241,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "data_loop_agent",
+        "cluster_name": "数据闭环 / Agent",
+        "score": 0.0305,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": 0.087258,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "spatial_world",
+        "cluster_name": "空间智能 / 世界模型",
+        "score": 0.0172,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": 0.04902,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      }
+    ]
+  },
+  {
+    "demo_id": "synthetic_agent",
+    "label": "合成画像 · 数据闭环/Agent",
+    "profile_text": "数据飞轮 自动标注 主动学习 长尾 数据质量 大模型 Agent Tool-Use Planner Reasoner 多模态 强化学习 评测",
+    "top_cluster": {
+      "cluster_id": "data_loop_agent",
+      "cluster_name": "数据闭环 / Agent",
+      "score": 0.8068,
+      "keyword_hit_score": 1.0,
+      "matched_terms": [
+        "数据飞轮",
+        "自动标注",
+        "主动学习",
+        "长尾",
+        "数据质量",
+        "大模型",
+        "agent",
+        "tool-use",
+        "planner",
+        "reasoner",
+        "多模态",
+        "强化学习",
+        "评测"
+      ],
+      "vector_similarity": 0.447976,
+      "evidence": "合成画像命中 13 个信号词：数据飞轮, 自动标注, 主动学习, 长尾, 数据质量, 大模型, agent, tool-use, planner, reasoner, 多模态, 强化学习, 评测",
+      "note": "仅 demo：非真人，不用于招聘决定"
+    },
+    "all_scores": [
+      {
+        "cluster_id": "data_loop_agent",
+        "cluster_name": "数据闭环 / Agent",
+        "score": 0.8068,
+        "keyword_hit_score": 1.0,
+        "matched_terms": [
+          "数据飞轮",
+          "自动标注",
+          "主动学习",
+          "长尾",
+          "数据质量",
+          "大模型",
+          "agent",
+          "tool-use",
+          "planner",
+          "reasoner",
+          "多模态",
+          "强化学习",
+          "评测"
+        ],
+        "vector_similarity": 0.447976,
+        "evidence": "合成画像命中 13 个信号词：数据飞轮, 自动标注, 主动学习, 长尾, 数据质量, 大模型, agent, tool-use, planner, reasoner, 多模态, 强化学习, 评测",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "ai_platform",
+        "cluster_name": "AI 软件 / 平台底座",
+        "score": 0.0659,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": 0.188418,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "edge_ai_os",
+        "cluster_name": "端侧 AI / OS / 推理部署",
+        "score": 0.0541,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": 0.154467,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "spatial_world",
+        "cluster_name": "空间智能 / 世界模型",
+        "score": 0.042,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": 0.119948,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "digital_builder",
+        "cluster_name": "数字管理构建者",
+        "score": 0.01,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": 0.028509,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      }
+    ]
+  },
+  {
+    "demo_id": "synthetic_digital",
+    "label": "合成画像 · 数字管理",
+    "profile_text": "运筹优化 供应链 需求预测 库存分配 路线规划 SQL Python 数据分析 业务建模 咨询 数字化",
+    "top_cluster": {
+      "cluster_id": "digital_builder",
+      "cluster_name": "数字管理构建者",
+      "score": 0.8421,
+      "keyword_hit_score": 1.0,
+      "matched_terms": [
+        "运筹",
+        "供应链",
+        "需求预测",
+        "库存",
+        "路线规划",
+        "sql",
+        "python",
+        "数据分析",
+        "业务建模",
+        "咨询",
+        "数字化"
+      ],
+      "vector_similarity": 0.548818,
+      "evidence": "合成画像命中 11 个信号词：运筹, 供应链, 需求预测, 库存, 路线规划, sql, python, 数据分析, 业务建模, 咨询, 数字化",
+      "note": "仅 demo：非真人，不用于招聘决定"
+    },
+    "all_scores": [
+      {
+        "cluster_id": "digital_builder",
+        "cluster_name": "数字管理构建者",
+        "score": 0.8421,
+        "keyword_hit_score": 1.0,
+        "matched_terms": [
+          "运筹",
+          "供应链",
+          "需求预测",
+          "库存",
+          "路线规划",
+          "sql",
+          "python",
+          "数据分析",
+          "业务建模",
+          "咨询",
+          "数字化"
+        ],
+        "vector_similarity": 0.548818,
+        "evidence": "合成画像命中 11 个信号词：运筹, 供应链, 需求预测, 库存, 路线规划, sql, python, 数据分析, 业务建模, 咨询, 数字化",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "data_loop_agent",
+        "cluster_name": "数据闭环 / Agent",
+        "score": 0.0592,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": 0.169187,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "spatial_world",
+        "cluster_name": "空间智能 / 世界模型",
+        "score": 0.0551,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": 0.15742,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "edge_ai_os",
+        "cluster_name": "端侧 AI / OS / 推理部署",
+        "score": 0.0293,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": 0.083673,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      },
+      {
+        "cluster_id": "ai_platform",
+        "cluster_name": "AI 软件 / 平台底座",
+        "score": 0.0024,
+        "keyword_hit_score": 0.0,
+        "matched_terms": [],
+        "vector_similarity": 0.00699,
+        "evidence": "合成画像命中 0 个信号词：无",
+        "note": "仅 demo：非真人，不用于招聘决定"
+      }
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "retrieved_at": "2026-12-22",
+  "scope": "大疆招聘官网公开页面（校招热招职位 + 校招项目/流程/数字管理计划），仅用于案例研究与公开证据引用。",
+  "sources": [
+    {
+      "source_id": "D01",
+      "title": "热招职位 - DJI大疆招聘",
+      "url": "https://careers.dji.com/zh-CN/campus/hot-jobs",
+      "retrieved_at": "2026-12-22",
+      "source_type": "企业官网公开页",
+      "raw_file": "raw/dji_hot_jobs_2026-12-22.html",
+      "page_description": "2027“拓疆者”校园招聘网申进行中，仅允许投递1次，请选择适合自己的岗位进行投递。",
+      "quote": "2027 “ 拓疆者 ” 校园招聘网申进行中，仅允许投递 1 次，请选择适合自己的岗位进行投递。",
+      "notes": "15 条热招岗位，含岗位名称、类别、城市与简介；这是企业官网的“热招”展示，不等于全部校招/社招岗位。",
+      "sha256": "2f24d5a06f1ccb290eded5b1cc3631de8a859f74bf3cc7a6971d9733ec6ccd4e"
+    },
+    {
+      "source_id": "D02",
+      "title": "校园招聘 - DJI大疆招聘",
+      "url": "https://careers.dji.com/zh-CN/campus",
+      "retrieved_at": "2026-12-22",
+      "source_type": "企业官网公开页",
+      "raw_file": "raw/dji_campus_2026-12-22.html",
+      "quote": "2027 “ 拓疆者 ” 校园招聘 招聘对象：2027 届高校毕业生 招聘时间：2026 年 6 月 25 日开启，招满即止",
+      "notes": "另含“数字管理构建者计划”（2026-08-07开启，2027届及优秀2026届，理工科背景优先）、实习生招聘全年开放、2026高校光学设计大赛等信息。",
+      "sha256": "6d18b0048cefbb9f1178251d0bdae6a12959b5f867f827cafb812de6242a5af7"
+    },
+    {
+      "source_id": "D03",
+      "title": "拓疆者校园招聘 - 校园招聘 - DJI大疆招聘",
+      "url": "https://careers.dji.com/zh-CN/campus/recruitment",
+      "retrieved_at": "2026-12-22",
+      "source_type": "企业官网公开页",
+      "raw_file": "raw/dji_campus_recruitment_2026-12-22.html",
+      "quote": "每位同学限投递一个职位，且投递后无法更新已投递的职位；初筛及复筛：7 月上旬 - 9 月中旬；面试：8 月下旬 - 10 月中旬；结果反馈：10 月下旬 - 11 月下旬。",
+      "notes": "页面显示 2027 拓疆者校园招聘于 2026-06-25 开启，招满即止。",
+      "sha256": "11c7f78c17667089e76797514098998cd76ec7def0c811e5d4155bfa2fd14047"
+    },
+    {
+      "source_id": "D04",
+      "title": "数字管理构建者计划 - DJI大疆招聘",
+      "url": "https://careers.dji.com/zh-CN/campus/digital-recruitment",
+      "retrieved_at": "2026-12-22",
+      "source_type": "企业官网公开页",
+      "raw_file": "raw/dji_digital_program_2026-12-22.html",
+      "quote": "将模糊的业务直觉和隐藏在经验中的判断规则，转化为清晰、可验证、可运行的代码与算法。",
+      "notes": "2026-08-07 开启；面向 2027 届及优秀 2026 届（理工科背景优先）；不占校招投递次数。",
+      "sha256": "c5f1387c1722b3848d9d7b4702f1ff72fabce793da606198acb05fe7a2838a03"
+    }
+  ]
+}

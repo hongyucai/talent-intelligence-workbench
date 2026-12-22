@@ -1,0 +1,75 @@
+{
+  "template_id": "enterprise_hiring_sourcing_v1",
+  "version": 1,
+  "created_at": "2026-12-22",
+  "use_when": "企业有明确的招聘需求/岗位列表，希望从公开需求洞察推进到 consent-first 的人才寻源与 30 天验证。",
+  "inputs": {
+    "demand_spec": "需求单/MissionSpec（问题、成功标准、非目标、风险）",
+    "official_job_snapshot": "官方招聘页的岗位快照（url、retrieved_at、岗位原文、城市）",
+    "direction_card": "定向结论与边界（可来自上次分析）",
+    "authorized_recruiter": "是否有授权招聘方/ATS/候选人同意渠道（bool + 说明）"
+  },
+  "steps": [
+    "DemandSpec：确认要验证的招聘问题与停手线",
+    "RolePersonas：从岗位簇提取能力信号、证据、面试追问",
+    "SourcingMap：公开渠道/会议/竞赛/开源 + 布尔搜索起点",
+    "ConsentIntake：候选人主动申请/内推的门户与同意、撤回、保留期",
+    "ExplainableMatch：技能/项目/城市/意向的可解释匹配；不读敏感属性",
+    "InterviewRubric：每簇的题单、评分 rubric、人工复审",
+    "OutcomeLedger：aggregate funnel + consent_verified",
+    "PlaybookVersion：Beta 后验 → proposal → human review → vN"
+  ],
+  "artifacts": [
+    "sourcing_playbook.json",
+    "sourcing_outcomes_template.json",
+    "sourcing_report.html",
+    "project_record.json",
+    "tests"
+  ],
+  "gates": [
+    "每个结论都回到 official_job_snapshot",
+    "没有 consent_verified=true 的 outcome 不能进入学习",
+    "不收集/不推断敏感属性",
+    "无授权不抓取私域简历/通讯录/私人群组",
+    "不伪造薪资/headcount/内推承诺",
+    "所有匹配只做建议，拒绝与录用必须由人负责",
+    "没有真实 outcome 不宣称“变准”"
+  ],
+  "cluster_schema": {
+    "id": "",
+    "name": "",
+    "priority": "核心|支撑|特殊计划",
+    "job_ids": [],
+    "summary": "",
+    "signals": [],
+    "channels": [],
+    "query": "",
+    "proof": [],
+    "interview": []
+  },
+  "outcome_fields": [
+    "outcome_id",
+    "cluster_id",
+    "channel",
+    "contacted",
+    "replies",
+    "screens",
+    "interviews",
+    "offers",
+    "accepts",
+    "consent_verified",
+    "observed_at"
+  ],
+  "learning_policy": {
+    "method": "按 cluster×channel 对 replies/contacted 做 Beta-Binomial",
+    "minimum_n": 5,
+    "human_review_required": true,
+    "never_auto_change": [
+      "consent contract",
+      "privacy/AEL gates",
+      "anti-discrimination rules",
+      "official job evidence"
+    ]
+  },
+  "example_instance": "state/dji_hiring/sourcing_playbook.json"
+}

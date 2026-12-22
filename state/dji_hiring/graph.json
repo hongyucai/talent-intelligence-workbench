@@ -1,0 +1,735 @@
+{
+  "generated_at": "2026-12-22T08:48:02+08:00",
+  "scope": "D01 15 hot jobs",
+  "counts": {
+    "nodes": 36,
+    "edges": 107,
+    "types": {
+      "company": 1,
+      "source": 4,
+      "job_category": 4,
+      "city": 3,
+      "capability_theme": 9,
+      "job": 15
+    }
+  },
+  "nodes": [
+    {
+      "id": "company:dji",
+      "type": "company",
+      "label": "大疆创新 / DJI"
+    },
+    {
+      "id": "source:D01",
+      "type": "source",
+      "label": "D01"
+    },
+    {
+      "id": "source:D02",
+      "type": "source",
+      "label": "D02"
+    },
+    {
+      "id": "source:D03",
+      "type": "source",
+      "label": "D03"
+    },
+    {
+      "id": "source:D04",
+      "type": "source",
+      "label": "D04"
+    },
+    {
+      "id": "category:嵌入式",
+      "type": "job_category",
+      "label": "嵌入式"
+    },
+    {
+      "id": "category:数字化",
+      "type": "job_category",
+      "label": "数字化"
+    },
+    {
+      "id": "category:算法",
+      "type": "job_category",
+      "label": "算法"
+    },
+    {
+      "id": "category:软件",
+      "type": "job_category",
+      "label": "软件"
+    },
+    {
+      "id": "city:上海",
+      "type": "city",
+      "label": "上海"
+    },
+    {
+      "id": "city:北京",
+      "type": "city",
+      "label": "北京"
+    },
+    {
+      "id": "city:深圳",
+      "type": "city",
+      "label": "深圳"
+    },
+    {
+      "id": "theme:空间智能 / 3D",
+      "type": "capability_theme",
+      "label": "空间智能 / 3D"
+    },
+    {
+      "id": "theme:端侧 / 嵌入式",
+      "type": "capability_theme",
+      "label": "端侧 / 嵌入式"
+    },
+    {
+      "id": "theme:软件 / 平台",
+      "type": "capability_theme",
+      "label": "软件 / 平台"
+    },
+    {
+      "id": "theme:大模型 / LLM",
+      "type": "capability_theme",
+      "label": "大模型 / LLM"
+    },
+    {
+      "id": "theme:推理部署 / 编译",
+      "type": "capability_theme",
+      "label": "推理部署 / 编译"
+    },
+    {
+      "id": "theme:机器学习 / 多模态",
+      "type": "capability_theme",
+      "label": "机器学习 / 多模态"
+    },
+    {
+      "id": "theme:Agent / Tool-Use",
+      "type": "capability_theme",
+      "label": "Agent / Tool-Use"
+    },
+    {
+      "id": "theme:世界模型 / 仿真",
+      "type": "capability_theme",
+      "label": "世界模型 / 仿真"
+    },
+    {
+      "id": "theme:数据闭环 / 自动标注",
+      "type": "capability_theme",
+      "label": "数据闭环 / 自动标注"
+    },
+    {
+      "id": "job:dji_campus_2027_01",
+      "type": "job",
+      "label": "Agent 智能作业算法工程师"
+    },
+    {
+      "id": "job:dji_campus_2027_02",
+      "type": "job",
+      "label": "大模型推理部署算法工程师"
+    },
+    {
+      "id": "job:dji_campus_2027_03",
+      "type": "job",
+      "label": "机器学习算法工程师"
+    },
+    {
+      "id": "job:dji_campus_2027_04",
+      "type": "job",
+      "label": "空间智能基础模型算法工程师"
+    },
+    {
+      "id": "job:dji_campus_2027_05",
+      "type": "job",
+      "label": "世界模型算法工程师"
+    },
+    {
+      "id": "job:dji_campus_2027_06",
+      "type": "job",
+      "label": "数据闭环与自动标注算法工程师"
+    },
+    {
+      "id": "job:dji_campus_2027_07",
+      "type": "job",
+      "label": "数字管理研发工程师（深圳）"
+    },
+    {
+      "id": "job:dji_campus_2027_08",
+      "type": "job",
+      "label": "空间智能 OS 工程师"
+    },
+    {
+      "id": "job:dji_campus_2027_09",
+      "type": "job",
+      "label": "空间智能应用开发工程师"
+    },
+    {
+      "id": "job:dji_campus_2027_10",
+      "type": "job",
+      "label": "端侧 AI 系统工程师"
+    },
+    {
+      "id": "job:dji_campus_2027_11",
+      "type": "job",
+      "label": "后端开发工程师（深圳）"
+    },
+    {
+      "id": "job:dji_campus_2027_12",
+      "type": "job",
+      "label": "AI DevOps 工程师"
+    },
+    {
+      "id": "job:dji_campus_2027_13",
+      "type": "job",
+      "label": "AI全栈开发工程师（深圳）"
+    },
+    {
+      "id": "job:dji_campus_2027_14",
+      "type": "job",
+      "label": "C++开发工程师（北京）"
+    },
+    {
+      "id": "job:dji_campus_2027_15",
+      "type": "job",
+      "label": "大前端开发工程师"
+    }
+  ],
+  "edges": [
+    {
+      "from": "company:dji",
+      "to": "source:D01",
+      "relation": "published_by"
+    },
+    {
+      "from": "company:dji",
+      "to": "source:D02",
+      "relation": "published_by"
+    },
+    {
+      "from": "company:dji",
+      "to": "source:D03",
+      "relation": "published_by"
+    },
+    {
+      "from": "company:dji",
+      "to": "source:D04",
+      "relation": "published_by"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_01",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_01",
+      "to": "category:算法",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_01",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_01",
+      "to": "city:上海",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_01",
+      "to": "city:北京",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_01",
+      "to": "theme:Agent / Tool-Use",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_01",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_02",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_02",
+      "to": "category:算法",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_02",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_02",
+      "to": "city:上海",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_02",
+      "to": "city:北京",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_02",
+      "to": "theme:端侧 / 嵌入式",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_02",
+      "to": "theme:软件 / 平台",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_02",
+      "to": "theme:大模型 / LLM",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_02",
+      "to": "theme:推理部署 / 编译",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_02",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_03",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_03",
+      "to": "category:算法",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_03",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_03",
+      "to": "city:上海",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_03",
+      "to": "theme:大模型 / LLM",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_03",
+      "to": "theme:机器学习 / 多模态",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_03",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_04",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_04",
+      "to": "category:算法",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_04",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_04",
+      "to": "city:上海",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_04",
+      "to": "city:北京",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_04",
+      "to": "theme:空间智能 / 3D",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_04",
+      "to": "theme:端侧 / 嵌入式",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_04",
+      "to": "theme:推理部署 / 编译",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_04",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_05",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_05",
+      "to": "category:算法",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_05",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_05",
+      "to": "city:上海",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_05",
+      "to": "city:北京",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_05",
+      "to": "theme:空间智能 / 3D",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_05",
+      "to": "theme:机器学习 / 多模态",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_05",
+      "to": "theme:世界模型 / 仿真",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_05",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_06",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_06",
+      "to": "category:算法",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_06",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_06",
+      "to": "city:上海",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_06",
+      "to": "city:北京",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_06",
+      "to": "theme:大模型 / LLM",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_06",
+      "to": "theme:数据闭环 / 自动标注",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_06",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_07",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_07",
+      "to": "category:数字化",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_07",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_07",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_08",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_08",
+      "to": "category:嵌入式",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_08",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_08",
+      "to": "city:上海",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_08",
+      "to": "theme:空间智能 / 3D",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_08",
+      "to": "theme:端侧 / 嵌入式",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_08",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_09",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_09",
+      "to": "category:嵌入式",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_09",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_09",
+      "to": "city:上海",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_09",
+      "to": "theme:空间智能 / 3D",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_09",
+      "to": "theme:端侧 / 嵌入式",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_09",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_10",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_10",
+      "to": "category:嵌入式",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_10",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_10",
+      "to": "city:上海",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_10",
+      "to": "theme:端侧 / 嵌入式",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_10",
+      "to": "theme:推理部署 / 编译",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_10",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_11",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_11",
+      "to": "category:软件",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_11",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_11",
+      "to": "theme:软件 / 平台",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_11",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_12",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_12",
+      "to": "category:软件",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_12",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_12",
+      "to": "city:上海",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_12",
+      "to": "city:北京",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_12",
+      "to": "theme:软件 / 平台",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_12",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_13",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_13",
+      "to": "category:软件",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_13",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_13",
+      "to": "theme:软件 / 平台",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_13",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_14",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_14",
+      "to": "category:软件",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_14",
+      "to": "city:北京",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_14",
+      "to": "theme:软件 / 平台",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_14",
+      "to": "source:D01",
+      "relation": "described_in"
+    },
+    {
+      "from": "company:dji",
+      "to": "job:dji_campus_2027_15",
+      "relation": "posts"
+    },
+    {
+      "from": "job:dji_campus_2027_15",
+      "to": "category:软件",
+      "relation": "in_category"
+    },
+    {
+      "from": "job:dji_campus_2027_15",
+      "to": "city:深圳",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_15",
+      "to": "city:北京",
+      "relation": "located_in"
+    },
+    {
+      "from": "job:dji_campus_2027_15",
+      "to": "theme:软件 / 平台",
+      "relation": "mentions_capability"
+    },
+    {
+      "from": "job:dji_campus_2027_15",
+      "to": "source:D01",
+      "relation": "described_in"
+    }
+  ]
+}

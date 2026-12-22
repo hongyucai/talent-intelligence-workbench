@@ -1,0 +1,49 @@
+{
+  "project_id": "dji_campus_2027_sourcing",
+  "project_type": "enterprise_hiring_sourcing",
+  "created_at": "2026-12-22T10:30:56+08:00",
+  "status": "playbook_draft",
+  "request": "以类似大疆校招的需求为起点，沉淀一个可复用的人才寻源项目模板。",
+  "inputs": [
+    "data/dji_hiring/dji_hot_jobs_2026-12-22.json",
+    "state/dji_hiring/direction_card.json"
+  ],
+  "artifacts": [
+    "state/dji_hiring/sourcing_playbook.json",
+    "state/dji_hiring/sourcing_report.html",
+    "deliverables/大疆招聘需求案例/大疆人才寻源作战包-3页.pdf",
+    "docs/39-从招聘洞察到人才寻源-项目沉淀.md",
+    "data/playbooks/enterprise_hiring_sourcing_v1.json"
+  ],
+  "outcomes": [],
+  "lessons": [
+    {
+      "lesson": "招聘洞察 ≠ 人才名单；先把岗位簇翻译成画像、布尔搜索与渠道地图，再用 consent-first 入口收人。",
+      "status": "adopt"
+    },
+    {
+      "lesson": "没有候选人授权/ATS 数据时，答案必须是“不能直接给真人名单”，并说明需要什么授权。",
+      "status": "adopt"
+    },
+    {
+      "lesson": "官方招聘页是 company self-description；Sourcing 推断必须与官方事实分开标注。",
+      "status": "adopt"
+    },
+    {
+      "lesson": "每个项目留下一版 Playbook + Outcome schema + 测试，下一轮只改可回滚的字段。",
+      "status": "adopt"
+    }
+  ],
+  "next_cel": [
+    "接入用户授权/候选人自荐数据",
+    "设置 funnel 埋点",
+    "30 天后运行 apply_outcomes",
+    "人工审核 v2"
+  ],
+  "not_verified": [
+    "真实候选人数据",
+    "真实招聘转化",
+    "渠道转化率",
+    "对大疆内部招聘流程的影响"
+  ]
+}
